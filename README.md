@@ -254,3 +254,5 @@ chmod 600 data/gt/*/*.json      # git 不保存 600 权限，克隆后默认是 
 - [REPORT.md](REPORT.md) 阶段 5 实验报告（Markdown 源）
 - [docs/report_stage6.html](docs/report_stage6.html) 网页版实验报告（图表内嵌，可直接打印为 PDF）
 - [results/stage5/figures](results/stage5/figures) 报告里的 5 张结果图（PNG）
+- [REVIEW.md](REVIEW.md) 大模型递归自我改进（RSI）精简综述（Markdown 源）
+- [docs/review_rsi.html](docs/review_rsi.html) 综述网页版（单文件，16 篇真实文献）

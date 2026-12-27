@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
-"""把 REPORT.md 渲染成单文件 HTML 报告（图片内嵌 base64，可直接发出去看）。"""
+"""把 Markdown 报告渲染成单文件 HTML（图片内嵌 base64，可直接发出去看）。
+
+默认渲染 REPORT.md -> docs/report_stage6.html；综述用：
+    python analysis/build_report.py --src REVIEW.md --out docs/review_rsi.html --title "RSI 综述"
+"""
 from __future__ import annotations
 
+import argparse
 import base64
 import re
 from pathlib import Path
@@ -9,8 +14,9 @@ from pathlib import Path
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "REPORT.md"
-OUT = ROOT / "docs" / "report_stage6.html"
+DEFAULT_SRC = ROOT / "REPORT.md"
+DEFAULT_OUT = ROOT / "docs" / "report_stage6.html"
+DEFAULT_TITLE = "阶段 6 实验报告 · Agent Harness RSI"
 
 CSS = """
 :root{--bg:#f7f8fa;--card:#fff;--ink:#1d232b;--muted:#6b7787;--line:#e4e8ee;--accent:#2b6cb0}
@@ -44,8 +50,16 @@ hr{border:none;border-top:1px solid var(--line);margin:28px 0}
 """
 
 
-def main() -> int:
-    text = SRC.read_text(encoding="utf-8")
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="Markdown 报告 -> 单文件 HTML")
+    ap.add_argument("--src", default=str(DEFAULT_SRC))
+    ap.add_argument("--out", default=str(DEFAULT_OUT))
+    ap.add_argument("--title", default=DEFAULT_TITLE)
+    ap.add_argument("--foot", default="本页由 analysis/build_report.py 从 Markdown 源生成，"
+                                    "未手工改数。")
+    args = ap.parse_args(argv)
+    src, out = Path(args.src), Path(args.out)
+    text = src.read_text(encoding="utf-8")
 
     def repl(m: re.Match) -> str:
         alt, rel = m.group(1), m.group(2)
@@ -61,13 +75,13 @@ def main() -> int:
     body = md.render(text)
     html = ("<!DOCTYPE html>\n<html lang=\"zh-CN\"><head><meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
-            "<title>阶段 6 实验报告 · Agent Harness RSI</title>\n<style>%s</style></head>\n"
-            "<body><main>%s<div class=\"foot\">本页由 analysis/build_report.py 从 REPORT.md "
-            "与 results/stage5/ 的真实产物生成，未手工改数。</div></main></body></html>\n"
-            % (CSS, body))
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(html, encoding="utf-8")
-    print("WROTE", OUT.relative_to(ROOT), len(html), "chars")
+            "<title>%s</title>\n<style>%s</style></head>\n"
+            "<body><main>%s<div class=\"foot\">%s</div></main></body></html>\n"
+            % (args.title, CSS, body, args.foot))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(html, encoding="utf-8")
+    print("WROTE", out.relative_to(ROOT) if out.is_relative_to(ROOT) else out,
+          len(html), "chars")
     return 0
 
 

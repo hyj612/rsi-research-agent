@@ -480,6 +480,19 @@ C 组逐轮（`results/stage5/C_v0_full_20261226_235630_budgetfix`）：
 
 ### 5. 遗留
 
-1. **RSI 文献综述报告未写**：按用户本次选择只做实验报告，综述留作后续单独任务。
+1. **RSI 文献综述已在第二轮补充完成**：见 `REVIEW.md` 与 `docs/review_rsi.html`（16 篇真实文献，arXiv 编号逐条核对）。
 2. 没有多次重复实验的误差曲线（单 seed、单轨迹），因此 fig2 只有一条轨迹。
 3. 未导出 PDF/Word：HTML 可直接浏览器打印成 PDF，仓库里以 Markdown 为源。
+
+### 6. 第二轮补充：RSI 文献综述
+
+| 项 | 内容 |
+|---|---|
+| 交付 | `REVIEW.md`（Markdown 源）、`docs/review_rsi.html`（单文件网页版，15 KB） |
+| 结构 | 摘要 → RSI 定义与三级分类（改输出/改参数/改脚手架）→ 四条技术路线 → 共同骨架"生成—评估—选择" → 六类风险 → 与本作业三组结果的对照 → 小结 → 参考文献 |
+| 文献 | 16 篇：Gödel Machine、STaR、Self-Refine、Reflexion、OPRO、Voyager、Self-Rewarding、TextGrad、PromptBreeder、ADAS、STOP、Gödel Agent、DGM、SEAL、AlphaEvolve、AI Scientist |
+| 核对方式 | 用 arXiv API 批量查询 id_list，逐条比对标题与作者后才写进参考文献；DGM 的 SWE-bench 20.0%→50.0%、Polyglot 14.2%→30.7% 取自其摘要原文 |
+| 与本作业的关系 | 本作业属 L3（改脚手架）最小闭环；实测 B（L1）79.06 > C（L3）66.51 > A 57.42，与文献"输出层自我修正更便宜、脚手架改动收益依赖强验证与预算"判断一致 |
+| 工具改动 | `analysis/build_report.py` 增加 `--src/--out/--title/--foot`，同一套样式渲染实验报告与综述 |
+
+HTML 自查：2 张表、8 个二级标题、16 条参考文献，无 Markdown 残留；正文不含手写数字以外的推断。
