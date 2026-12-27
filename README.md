@@ -256,3 +256,5 @@ chmod 600 data/gt/*/*.json      # git 不保存 600 权限，克隆后默认是 
 - [results/stage5/figures](results/stage5/figures) 报告里的 5 张结果图（PNG）
 - [REVIEW.md](REVIEW.md) 大模型递归自我改进（RSI）精简综述（Markdown 源）
 - [docs/review_rsi.html](docs/review_rsi.html) 综述网页版（单文件，16 篇真实文献）
+- [docs/报告_合并.docx](docs/报告_合并.docx) 合并版 Word 报告：封面 + 目录 + 综述 + 实验报告
+  （18 页，`python analysis/build_docx.py` 可重新生成）
