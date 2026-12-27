@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# 临时文件与编辑器
+*.b64
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+
+# 说明：data/ 与 results/ 是本项目的证据链，故意不忽略。
+# 若只想提交精简结果，可自行加一行：results/**/outputs/

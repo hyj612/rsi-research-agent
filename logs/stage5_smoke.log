@@ -1,0 +1,49 @@
+[信息] 模型加载中：/home/test1/models/Qwen2.5-14B-Instruct
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   0%|          | 1/579 [00:00<01:52,  5.14it/s]Loading weights:   0%|          | 2/579 [00:00<02:08,  4.51it/s]Loading weights:   3%|▎         | 16/579 [00:00<00:13, 41.56it/s]Loading weights:   5%|▍         | 28/579 [00:00<00:08, 63.52it/s]Loading weights:   7%|▋         | 42/579 [00:00<00:06, 85.08it/s]Loading weights:  10%|█         | 60/579 [00:00<00:04, 112.38it/s]Loading weights:  13%|█▎        | 76/579 [00:00<00:04, 123.55it/s]Loading weights:  16%|█▌        | 90/579 [00:01<00:04, 116.83it/s]Loading weights:  18%|█▊        | 106/579 [00:01<00:03, 128.54it/s]Loading weights:  21%|██        | 120/579 [00:01<00:03, 129.59it/s]Loading weights:  23%|██▎       | 136/579 [00:01<00:03, 130.84it/s]Loading weights:  26%|██▌       | 150/579 [00:01<00:03, 120.03it/s]Loading weights:  29%|██▉       | 167/579 [00:01<00:03, 130.47it/s]Loading weights:  32%|███▏      | 184/579 [00:01<00:02, 138.99it/s]Loading weights:  34%|███▍      | 199/579 [00:01<00:02, 134.54it/s]Loading weights:  37%|███▋      | 215/579 [00:01<00:02, 139.76it/s]Loading weights:  40%|████      | 232/579 [00:02<00:02, 143.36it/s]Loading weights:  43%|████▎     | 247/579 [00:02<00:02, 129.65it/s]Loading weights:  45%|████▌     | 262/579 [00:02<00:02, 134.38it/s]Loading weights:  48%|████▊     | 276/579 [00:02<00:02, 134.74it/s]Loading weights:  50%|█████     | 292/579 [00:02<00:02, 120.91it/s]Loading weights:  54%|█████▎    | 310/579 [00:02<00:02, 133.70it/s]Loading weights:  56%|█████▌    | 324/579 [00:02<00:01, 133.32it/s]Loading weights:  58%|█████▊    | 338/579 [00:02<00:01, 132.05it/s]Loading weights:  61%|██████    | 352/579 [00:03<00:01, 120.12it/s]Loading weights:  63%|██████▎   | 365/579 [00:03<00:01, 112.63it/s]Loading weights:  65%|██████▌   | 378/579 [00:03<00:01, 111.22it/s]Loading weights:  68%|██████▊   | 394/579 [00:03<00:01, 121.33it/s]Loading weights:  70%|███████   | 408/579 [00:03<00:01, 126.24it/s]Loading weights:  73%|███████▎  | 421/579 [00:03<00:01, 125.49it/s]Loading weights:  75%|███████▌  | 436/579 [00:03<00:01, 120.87it/s]Loading weights:  78%|███████▊  | 450/579 [00:03<00:01, 121.28it/s]Loading weights:  81%|████████  | 468/579 [00:03<00:00, 135.51it/s]Loading weights:  84%|████████▎ | 484/579 [00:04<00:00, 134.96it/s]Loading weights:  86%|████████▌ | 498/579 [00:04<00:00, 121.02it/s]Loading weights:  89%|████████▉ | 514/579 [00:04<00:00, 130.19it/s]Loading weights:  92%|█████████▏| 532/579 [00:04<00:00, 134.96it/s]Loading weights:  94%|█████████▍| 546/579 [00:04<00:00, 124.09it/s]Loading weights:  97%|█████████▋| 559/579 [00:04<00:00, 125.14it/s]Loading weights:  99%|█████████▉| 574/579 [00:04<00:00, 131.37it/s]Loading weights: 100%|██████████| 579/579 [00:04<00:00, 119.80it/s]
+[信息] 模型加载完成 10.2s，显存 27.5GB (device0 peak)
+[v0] 1/3 val_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 27.9s
+[v0] 2/3 val_t0002 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 22.2s
+[v0] 3/3 val_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 37.8s
+
+================================================================
+组=B harness=v0 n=3 平均分=95.83 达标(>=80.0)=3/3
+调用=6 tokens=8801+2242 生成耗时=87.13s
+
+分任务类型：
+  T1_mean_rank       n=1 mean=100.0
+  T2_std_stability   n=1 mean=93.75
+  T3_diff_compare    n=1 mean=93.75
+
+分场景：
+  duplicates           n=1 mean=93.75
+  missing_values       n=1 mean=93.75
+  normal               n=1 mean=100.0
+
+产出目录：/home/test1/rsi_research_agent/results/stage5/B_v0_debug_20261226_185540_bcheck
+================================================================
+===== C test 解封 =====
+[恢复] results/stage4/C_v0_debug_20261226_182837_hist
+[信息] 加载模型 /home/test1/models/Qwen2.5-14B-Instruct
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   0%|          | 1/579 [00:00<01:49,  5.30it/s]Loading weights:   0%|          | 2/579 [00:00<02:01,  4.75it/s]Loading weights:   3%|▎         | 16/579 [00:00<00:12, 43.32it/s]Loading weights:   5%|▌         | 29/579 [00:00<00:08, 67.84it/s]Loading weights:   7%|▋         | 42/579 [00:00<00:06, 81.42it/s]Loading weights:   9%|▉         | 54/579 [00:00<00:05, 90.71it/s]Loading weights:  12%|█▏        | 70/579 [00:00<00:04, 109.68it/s]Loading weights:  14%|█▍        | 83/579 [00:01<00:04, 112.39it/s]Loading weights:  17%|█▋        | 96/579 [00:01<00:04, 115.09it/s]Loading weights:  19%|█▉        | 109/579 [00:01<00:04, 116.45it/s]Loading weights:  21%|██        | 121/579 [00:01<00:04, 112.76it/s]Loading weights:  23%|██▎       | 136/579 [00:01<00:03, 119.99it/s]Loading weights:  26%|██▌       | 149/579 [00:01<00:03, 118.55it/s]Loading weights:  28%|██▊       | 162/579 [00:01<00:03, 115.21it/s]Loading weights:  30%|███       | 175/579 [00:01<00:03, 117.53it/s]Loading weights:  33%|███▎      | 192/579 [00:01<00:03, 127.82it/s]Loading weights:  36%|███▌      | 207/579 [00:02<00:02, 133.97it/s]Loading weights:  38%|███▊      | 221/579 [00:02<00:03, 117.73it/s]Loading weights:  40%|████      | 234/579 [00:02<00:02, 115.76it/s]Loading weights:  43%|████▎     | 250/579 [00:02<00:02, 122.28it/s]Loading weights:  46%|████▋     | 268/579 [00:02<00:02, 130.62it/s]Loading weights:  49%|████▊     | 282/579 [00:02<00:02, 121.99it/s]Loading weights:  51%|█████▏    | 298/579 [00:02<00:02, 128.03it/s]Loading weights:  55%|█████▍    | 316/579 [00:02<00:01, 134.70it/s]Loading weights:  57%|█████▋    | 330/579 [00:03<00:02, 116.49it/s]Loading weights:  60%|█████▉    | 346/579 [00:03<00:01, 126.13it/s]Loading weights:  62%|██████▏   | 360/579 [00:03<00:01, 126.44it/s]Loading weights:  65%|██████▍   | 376/579 [00:03<00:01, 128.13it/s]Loading weights:  67%|██████▋   | 390/579 [00:03<00:01, 116.78it/s]Loading weights:  70%|███████   | 407/579 [00:03<00:01, 127.95it/s]Loading weights:  73%|███████▎  | 424/579 [00:03<00:01, 127.74it/s]Loading weights:  76%|███████▌  | 438/579 [00:03<00:01, 127.50it/s]Loading weights:  79%|███████▉  | 456/579 [00:04<00:00, 140.19it/s]Loading weights:  81%|████████▏ | 471/579 [00:04<00:00, 122.36it/s]Loading weights:  84%|████████▍ | 486/579 [00:04<00:00, 122.46it/s]Loading weights:  86%|████████▌ | 499/579 [00:04<00:00, 124.10it/s]Loading weights:  88%|████████▊ | 512/579 [00:04<00:00, 125.09it/s]Loading weights:  91%|█████████ | 525/579 [00:04<00:00, 123.44it/s]Loading weights:  93%|█████████▎| 538/579 [00:04<00:00, 117.93it/s]Loading weights:  96%|█████████▌| 556/579 [00:04<00:00, 132.33it/s]Loading weights:  98%|█████████▊| 570/579 [00:04<00:00, 127.26it/s]Loading weights: 100%|██████████| 579/579 [00:04<00:00, 116.24it/s]
+[信息] 加载完成 10.6s，27.5GB (device0 peak)
+[r0_val_best] val_t0001 已存在，跳过
+[r0_val_best] val_t0002 已存在，跳过
+[r0_val_best] val_t0003 已存在，跳过
+[基线] v0 在 val（3 题）平均 95.83 分，token 11119
+[第 1 轮] 已完成，跳过
+[第 2 轮] 已完成，跳过
+[第 3 轮] 已完成，跳过
+
+[解封] test 集 3 题，用最终 Harness v0 评一次
+[final_test_best] 1/3 test_t0001 | T1_mean_rank | unbalanced_seeds ... score=0.0     [LOW] calls=4 111.1s
+[final_test_best] 2/3 test_t0002 | T2_std_stability | ties ... score=0.0     [LOW] calls=4 76.2s
+[final_test_best] 3/3 test_t0003 | T3_diff_compare | single_valid_sample ... score=0.0     [LOW] calls=0 46.1s
+
+================================================================
+RSI 结束：v0 → v0，val 95.83 分
+  第1轮 拒绝：opt 85.42 / val 95.83 → 87.5
+  第2轮 拒绝：opt 85.42 / val 95.83 → 78.45
+  第3轮 拒绝：opt 85.42 / val 95.83 → 78.45
+总调用 10 次（其中优化器 3 次），墙钟 233.5s
+产物：results/stage4/C_v0_debug_20261226_182837_hist
+================================================================

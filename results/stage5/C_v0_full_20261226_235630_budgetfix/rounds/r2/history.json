@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v1",
+    "candidate": "v1",
+    "changed_fields": [
+      "guidance"
+    ],
+    "change_summary": "增加检查和报告数据处理数量的要求，确保结论正确性",
+    "diff_excerpt": "+2. 数据可能含完全重复的记录、Macro-F1 缺失的行、以及有效样本不足 2 个的方法。请在 answer 的 evidence 字段中如实报告 {\"dup_removed\": <因完全重复而删除的行数>, \"missing_skipped\": <因 Macro-F1 缺失而跳过的行数>}，数量必须与你实际代码的处理一致。务必确保这些数量准确无误。\n+5. answer 是一个扁平 JSON：顶层放【必须输出的字段】+ evidence；此外若信息可得，请一并给出 method_scores、best_mean、tied_methods、insufficient_n_methods（有效样本数 < 2 的方法列表）。务必确保所有字段的值准确无误。",
+    "rejected_reasons": [
+      "val 提升不足：64.49 < 75.82 + 1.0"
+    ]
+  }
+]

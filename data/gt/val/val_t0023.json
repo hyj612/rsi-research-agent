@@ -1,0 +1,55 @@
+{
+  "task_id": "val_t0023",
+  "split": "val",
+  "task_type": "T5_seed_stability",
+  "scenario": "missing_values",
+  "expected": {
+    "per_method": {
+      "Baseline": {
+        "best_seed": 666,
+        "worst_seed": 123,
+        "seed_range": 0.0235
+      },
+      "Fusion": {
+        "best_seed": 777,
+        "worst_seed": 3407,
+        "seed_range": 0.0831
+      },
+      "Genos": {
+        "best_seed": 777,
+        "worst_seed": 42,
+        "seed_range": 0.0359
+      }
+    },
+    "most_stable_method": "Baseline",
+    "method_scores": {
+      "Baseline": 0.807725,
+      "Fusion": 0.84035,
+      "Genos": 0.87292
+    }
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*",
+      "per_method.*.seed_range",
+      "per_method.*.best_seed",
+      "per_method.*.worst_seed"
+    ],
+    "exact": [
+      "most_stable_method"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 18,
+    "dup_removed": 0,
+    "missing_skipped": 3,
+    "valid_counts": {
+      "Baseline": 4,
+      "Fusion": 6,
+      "Genos": 5
+    },
+    "data_status": "ok"
+  }
+}

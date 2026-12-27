@@ -1,0 +1,3 @@
+A=results/stage5/A_v0_full_20261226_193212_full
+B=results/stage5/B_v0_full_20261226_203808_full
+C=results/stage5/C_v0_full_20261226_235630_budgetfix

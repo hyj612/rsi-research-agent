@@ -1,0 +1,37 @@
+{
+  "group": "C",
+  "experiment": "rsi",
+  "mode": "full",
+  "initial_harness": "agent/harness/v0.json",
+  "initial_harness_sha256": "f4437dcac1410109765bc0decc2045af2f44497bf27dffb6907fe772ab81ab3b",
+  "rsi": {
+    "rounds": 3,
+    "accept_val_delta": 1.0,
+    "max_token_ratio": 1.5,
+    "max_optimizer_calls_per_round": 40,
+    "max_optimizer_calls_total": 120
+  },
+  "rounds": 3,
+  "n_opt": 45,
+  "n_val": 25,
+  "test_split_touched": true,
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "budget": {
+    "max_model_calls_per_task": 4,
+    "wall_timeout_seconds": 300,
+    "max_total_model_calls": 20000
+  },
+  "accuracy_threshold": 80.0,
+  "started_at": "2026-12-26T23:56:30",
+  "wall_seconds": 10851.2,
+  "notes": "",
+  "test_evaluated_after_all_rounds": true,
+  "finished_at": "2026-12-27T02:57:31"
+}

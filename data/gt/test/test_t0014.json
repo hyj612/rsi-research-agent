@@ -1,0 +1,35 @@
+{
+  "task_id": "test_t0014",
+  "split": "test",
+  "task_type": "T2_std_stability",
+  "scenario": "single_valid_sample",
+  "expected": {
+    "method_stds": {
+      "Baseline": 0.011165,
+      "Fusion": 0.0,
+      "Genos": 0.01122
+    },
+    "most_stable_method": "Fusion"
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_stds.*"
+    ],
+    "exact": [
+      "most_stable_method"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 9,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 4,
+      "Fusion": 1,
+      "Genos": 4
+    },
+    "data_status": "ok"
+  }
+}

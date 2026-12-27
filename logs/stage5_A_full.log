@@ -1,0 +1,117 @@
+[信息] 模型加载中：/home/test1/models/Qwen2.5-14B-Instruct
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   0%|          | 1/579 [00:00<01:20,  7.17it/s]Loading weights:   0%|          | 2/579 [00:00<01:40,  5.76it/s]Loading weights:   3%|▎         | 17/579 [00:00<00:11, 48.56it/s]Loading weights:   5%|▌         | 30/579 [00:00<00:08, 68.47it/s]Loading weights:   7%|▋         | 42/579 [00:00<00:06, 81.11it/s]Loading weights:   9%|▉         | 54/579 [00:00<00:06, 87.48it/s]Loading weights:  11%|█▏        | 66/579 [00:00<00:05, 92.10it/s]Loading weights:  13%|█▎        | 78/579 [00:01<00:05, 94.68it/s]Loading weights:  16%|█▌        | 90/579 [00:01<00:05, 97.35it/s]Loading weights:  18%|█▊        | 102/579 [00:01<00:04, 99.42it/s]Loading weights:  20%|█▉        | 114/579 [00:01<00:04, 99.94it/s]Loading weights:  22%|██▏       | 126/579 [00:01<00:04, 101.25it/s]Loading weights:  24%|██▍       | 138/579 [00:01<00:04, 101.67it/s]Loading weights:  26%|██▌       | 150/579 [00:01<00:04, 102.72it/s]Loading weights:  28%|██▊       | 162/579 [00:01<00:04, 102.81it/s]Loading weights:  30%|███       | 174/579 [00:01<00:03, 103.41it/s]Loading weights:  32%|███▏      | 186/579 [00:02<00:03, 103.30it/s]Loading weights:  34%|███▍      | 197/579 [00:02<00:03, 102.48it/s]Loading weights:  36%|███▋      | 210/579 [00:02<00:03, 105.74it/s]Loading weights:  38%|███▊      | 221/579 [00:02<00:03, 103.00it/s]Loading weights:  40%|████      | 234/579 [00:02<00:03, 107.29it/s]Loading weights:  42%|████▏     | 246/579 [00:02<00:03, 107.12it/s]Loading weights:  45%|████▍     | 258/579 [00:02<00:03, 106.47it/s]Loading weights:  47%|████▋     | 270/579 [00:02<00:02, 106.32it/s]Loading weights:  49%|████▊     | 282/579 [00:02<00:02, 105.58it/s]Loading weights:  51%|█████     | 294/579 [00:03<00:02, 105.39it/s]Loading weights:  53%|█████▎    | 306/579 [00:03<00:02, 106.53it/s]Loading weights:  55%|█████▍    | 318/579 [00:03<00:02, 105.32it/s]Loading weights:  57%|█████▋    | 329/579 [00:03<00:02, 101.46it/s]Loading weights:  59%|█████▉    | 342/579 [00:03<00:02, 103.61it/s]Loading weights:  61%|██████    | 354/579 [00:03<00:02, 102.96it/s]Loading weights:  63%|██████▎   | 366/579 [00:03<00:02, 102.60it/s]Loading weights:  65%|██████▌   | 377/579 [00:03<00:02, 100.28it/s]Loading weights:  67%|██████▋   | 390/579 [00:04<00:01, 103.89it/s]Loading weights:  69%|██████▉   | 402/579 [00:04<00:01, 104.73it/s]Loading weights:  72%|███████▏  | 414/579 [00:04<00:01, 105.14it/s]Loading weights:  74%|███████▎  | 426/579 [00:04<00:01, 106.39it/s]Loading weights:  76%|███████▌  | 438/579 [00:04<00:01, 105.93it/s]Loading weights:  78%|███████▊  | 450/579 [00:04<00:01, 105.05it/s]Loading weights:  80%|███████▉  | 462/579 [00:04<00:01, 105.77it/s]Loading weights:  82%|████████▏ | 474/579 [00:04<00:00, 105.54it/s]Loading weights:  84%|████████▍ | 486/579 [00:04<00:00, 104.98it/s]Loading weights:  86%|████████▌ | 497/579 [00:05<00:00, 101.92it/s]Loading weights:  88%|████████▊ | 510/579 [00:05<00:00, 106.09it/s]Loading weights:  90%|█████████ | 522/579 [00:05<00:00, 105.60it/s]Loading weights:  92%|█████████▏| 534/579 [00:05<00:00, 105.53it/s]Loading weights:  94%|█████████▍| 546/579 [00:05<00:00, 105.04it/s]Loading weights:  96%|█████████▋| 558/579 [00:05<00:00, 104.71it/s]Loading weights:  98%|█████████▊| 570/579 [00:05<00:00, 104.85it/s]Loading weights: 100%|██████████| 579/579 [00:05<00:00, 100.15it/s]
+[信息] 模型加载完成 10.7s，显存 27.5GB (device0 peak)
+[v0] 1/90 opt_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 24.1s
+[v0] 2/90 opt_t0002 | T2_std_stability | missing_values ... score=68.75   [LOW] calls=2 20.9s
+[v0] 3/90 opt_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 27.8s
+[v0] 4/90 opt_t0004 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 31.1s
+[v0] 5/90 opt_t0005 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 37.4s
+[v0] 6/90 opt_t0006 | T6_conclusion | single_valid_sample ... score=70.0    [LOW] calls=3 44.0s
+[v0] 7/90 opt_t0007 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 23.5s
+[v0] 8/90 opt_t0008 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 54.4s
+[v0] 9/90 opt_t0009 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=3 57.0s
+[v0] 10/90 opt_t0010 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 32.0s
+[v0] 11/90 opt_t0011 | T5_seed_stability | ties ... score=100.0   [OK ] calls=4 105.8s
+[v0] 12/90 opt_t0012 | T6_conclusion | single_valid_sample ... score=53.3333 [LOW] calls=2 23.8s
+[v0] 13/90 opt_t0013 | T1_mean_rank | normal ... score=100.0   [OK ] calls=3 53.8s
+[v0] 14/90 opt_t0014 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 33.5s
+[v0] 15/90 opt_t0015 | T3_diff_compare | duplicates ... score=100.0   [OK ] calls=4 34.2s
+[v0] 16/90 opt_t0016 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 33.0s
+[v0] 17/90 opt_t0017 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 33.6s
+[v0] 18/90 opt_t0018 | T6_conclusion | single_valid_sample ... score=80.0    [OK ] calls=2 32.7s
+[v0] 19/90 opt_t0019 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 21.1s
+[v0] 20/90 opt_t0020 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 30.6s
+[v0] 21/90 opt_t0021 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 39.4s
+[v0] 22/90 opt_t0022 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 15.6s
+[v0] 23/90 opt_t0023 | T5_seed_stability | ties ... score=0.0     [LOW] calls=4 80.5s
+[v0] 24/90 opt_t0024 | T6_conclusion | single_valid_sample ... score=0.0     [LOW] calls=4 83.4s
+[v0] 25/90 opt_t0025 | T1_mean_rank | normal ... score=100.0   [OK ] calls=3 51.4s
+[v0] 26/90 opt_t0026 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 33.3s
+[v0] 27/90 opt_t0027 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=4 50.1s
+[v0] 28/90 opt_t0028 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=3 53.5s
+[v0] 29/90 opt_t0029 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 31.2s
+[v0] 30/90 opt_t0030 | T6_conclusion | single_valid_sample ... score=80.0    [OK ] calls=3 49.6s
+[v0] 31/90 opt_t0031 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 23.4s
+[v0] 32/90 opt_t0032 | T2_std_stability | missing_values ... score=68.75   [LOW] calls=2 22.2s
+[v0] 33/90 opt_t0033 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=3 55.2s
+[v0] 34/90 opt_t0034 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 32.8s
+[v0] 35/90 opt_t0035 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 32.5s
+[v0] 36/90 opt_t0036 | T6_conclusion | single_valid_sample ... score=53.3333 [LOW] calls=4 55.4s
+[v0] 37/90 opt_t0037 | T1_mean_rank | normal ... score=100.0   [OK ] calls=3 54.9s
+[v0] 38/90 opt_t0038 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 21.3s
+[v0] 39/90 opt_t0039 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 32.2s
+[v0] 40/90 opt_t0040 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 30.8s
+[v0] 41/90 opt_t0041 | T5_seed_stability | ties ... score=100.0   [OK ] calls=3 58.1s
+[v0] 42/90 opt_t0042 | T6_conclusion | single_valid_sample ... score=70.0    [LOW] calls=3 43.7s
+[v0] 43/90 opt_t0043 | T1_mean_rank | normal ... score=100.0   [OK ] calls=3 39.7s
+[v0] 44/90 opt_t0044 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 21.4s
+[v0] 45/90 opt_t0045 | T3_diff_compare | corrupted_csv ... score=0.0     [LOW] calls=4 51.4s
+[v0] 46/90 val_t0001 | T1_mean_rank | unbalanced_seeds ... score=100.0   [OK ] calls=3 43.4s
+[v0] 47/90 val_t0002 | T2_std_stability | ties ... score=100.0   [OK ] calls=4 64.9s
+[v0] 48/90 val_t0003 | T3_diff_compare | single_valid_sample ... score=100.0   [OK ] calls=2 31.2s
+[v0] 49/90 val_t0004 | T4_best_method | normal ... score=100.0   [OK ] calls=2 15.4s
+[v0] 50/90 val_t0005 | T5_seed_stability | missing_values ... score=0.0     [LOW] calls=4 97.3s
+[v0] 51/90 val_t0006 | T6_conclusion | duplicates ... score=93.3333 [OK ] calls=2 25.6s
+[v0] 52/90 val_t0007 | T1_mean_rank | unbalanced_seeds ... score=100.0   [OK ] calls=2 23.1s
+[v0] 53/90 val_t0008 | T2_std_stability | ties ... score=100.0   [OK ] calls=2 30.3s
+[v0] 54/90 val_t0009 | T3_diff_compare | single_valid_sample ... score=100.0   [OK ] calls=3 71.2s
+[v0] 55/90 val_t0010 | T4_best_method | normal ... score=60.0    [LOW] calls=2 21.6s
+[v0] 56/90 val_t0011 | T5_seed_stability | missing_values ... score=12.5    [LOW] calls=3 52.9s
+[v0] 57/90 val_t0012 | T6_conclusion | duplicates ... score=68.3333 [LOW] calls=3 51.3s
+[v0] 58/90 val_t0013 | T1_mean_rank | unbalanced_seeds ... score=100.0   [OK ] calls=2 23.9s
+[v0] 59/90 val_t0014 | T2_std_stability | ties ... score=68.75   [LOW] calls=4 60.1s
+[v0] 60/90 val_t0015 | T3_diff_compare | single_valid_sample ... score=100.0   [OK ] calls=3 54.2s
+[v0] 61/90 val_t0016 | T4_best_method | normal ... score=100.0   [OK ] calls=3 28.6s
+[v0] 62/90 val_t0017 | T5_seed_stability | missing_values ... score=68.75   [LOW] calls=2 38.0s
+[v0] 63/90 val_t0018 | T6_conclusion | duplicates ... score=0.0     [LOW] calls=4 77.4s
+[v0] 64/90 val_t0019 | T1_mean_rank | unbalanced_seeds ... score=100.0   [OK ] calls=2 23.7s
+[v0] 65/90 val_t0020 | T2_std_stability | ties ... score=100.0   [OK ] calls=2 22.4s
+[v0] 66/90 val_t0021 | T3_diff_compare | single_valid_sample ... score=0.0     [LOW] calls=4 90.6s
+[v0] 67/90 val_t0022 | T4_best_method | normal ... score=100.0   [OK ] calls=3 32.0s
+[v0] 68/90 val_t0023 | T5_seed_stability | missing_values ... score=93.75   [OK ] calls=4 59.0s
+[v0] 69/90 val_t0024 | T6_conclusion | duplicates ... score=73.3333 [LOW] calls=2 34.8s
+[v0] 70/90 val_t0025 | T1_mean_rank | corrupted_csv ... score=50.0    [LOW] calls=3 42.2s
+[v0] 71/90 test_t0001 | T1_mean_rank | ties ... score=100.0   [OK ] calls=2 22.6s
+[v0] 72/90 test_t0002 | T2_std_stability | single_valid_sample ... score=0.0     [LOW] calls=4 40.8s
+[v0] 73/90 test_t0003 | T3_diff_compare | normal ... score=100.0   [OK ] calls=2 32.4s
+[v0] 74/90 test_t0004 | T4_best_method | missing_values ... score=0.0     [LOW] calls=4 71.6s
+[v0] 75/90 test_t0005 | T5_seed_stability | duplicates ... score=0.0     [LOW] calls=4 96.4s
+[v0] 76/90 test_t0006 | T6_conclusion | unbalanced_seeds ... score=100.0   [OK ] calls=3 50.2s
+[v0] 77/90 test_t0007 | T1_mean_rank | ties ... score=100.0   [OK ] calls=2 20.9s
+[v0] 78/90 test_t0008 | T2_std_stability | single_valid_sample ... score=58.3334 [LOW] calls=2 19.0s
+[v0] 79/90 test_t0009 | T3_diff_compare | normal ... score=100.0   [OK ] calls=3 67.0s
+[v0] 80/90 test_t0010 | T4_best_method | missing_values ... score=95.0    [OK ] calls=3 55.1s
+[v0] 81/90 test_t0011 | T5_seed_stability | duplicates ... score=0.0     [LOW] calls=4 82.9s
+[v0] 82/90 test_t0012 | T6_conclusion | unbalanced_seeds ... score=76.6667 [LOW] calls=3 48.7s
+[v0] 83/90 test_t0013 | T1_mean_rank | ties ... score=100.0   [OK ] calls=2 23.9s
+[v0] 84/90 test_t0014 | T2_std_stability | single_valid_sample ... score=58.3334 [LOW] calls=3 32.6s
+[v0] 85/90 test_t0015 | T3_diff_compare | normal ... score=100.0   [OK ] calls=2 32.3s
+[v0] 86/90 test_t0016 | T4_best_method | missing_values ... score=0.0     [LOW] calls=4 78.9s
+[v0] 87/90 test_t0017 | T5_seed_stability | duplicates ... score=0.0     [LOW] calls=4 76.0s
+[v0] 88/90 test_t0018 | T6_conclusion | unbalanced_seeds ... score=60.0    [LOW] calls=3 44.4s
+[v0] 89/90 test_t0019 | T1_mean_rank | ties ... score=100.0   [OK ] calls=3 38.3s
+[v0] 90/90 test_t0020 | T2_std_stability | corrupted_csv ... score=0.0     [LOW] calls=4 78.1s
+
+================================================================
+组=A harness=v0 n=90 平均分=76.74 达标(>=80.0)=60/90
+调用=246 tokens=434617+105154 生成耗时=3914.07s
+
+分任务类型：
+  T1_mean_rank       n=17 mean=97.06
+  T2_std_stability   n=16 mean=74.09
+  T3_diff_compare    n=15 mean=84.17
+  T4_best_method     n=14 mean=82.5
+  T5_seed_stability  n=14 mean=55.36
+  T6_conclusion      n=14 mean=62.74
+
+分场景：
+  corrupted_csv        n=3 mean=16.67
+  duplicates           n=14 mean=64.11
+  missing_values       n=15 mean=64.67
+  normal               n=15 mean=97.33
+  single_valid_sample  n=14 mean=58.81
+  ties                 n=15 mean=91.25
+  unbalanced_seeds     n=14 mean=95.48
+
+产出目录：/home/test1/rsi_research_agent/results/stage5/A_v0_full_20261226_193212_full
+================================================================

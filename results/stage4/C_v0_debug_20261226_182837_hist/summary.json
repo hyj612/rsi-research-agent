@@ -1,0 +1,84 @@
+{
+  "group": "C",
+  "experiment": "rsi",
+  "mode": "debug",
+  "initial_version": "v0",
+  "final_version": "v0",
+  "final_val_score": 95.83,
+  "baseline_val_score": 95.83,
+  "accepted_rounds": [],
+  "rejected_rounds": [
+    1,
+    2,
+    3
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 87.5,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加检查数据完整性的步骤，并明确要求上报数据处理数量",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：87.5 < 95.83 + 1.0"
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 78.45,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "加强了关于数据处理数量的上报和数据完整性检查的要求",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：78.45 < 95.83 + 1.0",
+        "成本超限：19424 > 1.5 × 11119"
+      ]
+    },
+    {
+      "round": 3,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 78.45,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "在 guidance 中增加数据检查和处理数量上报的具体要求",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：78.45 < 95.83 + 1.0",
+        "成本超限：19386 > 1.5 × 11119"
+      ]
+    }
+  ],
+  "total_model_calls": 8,
+  "total_tokens": {
+    "prompt": 14483,
+    "completion": 3723
+  },
+  "wall_seconds": 147.7,
+  "test_split_touched": true,
+  "test": {
+    "n": 3,
+    "mean_score": 100.0,
+    "accuracy": 1.0,
+    "model_calls": 8,
+    "tokens": 18206,
+    "wall_seconds": 147.7,
+    "harness_version": "v0"
+  },
+  "optimization_calls": 3
+}

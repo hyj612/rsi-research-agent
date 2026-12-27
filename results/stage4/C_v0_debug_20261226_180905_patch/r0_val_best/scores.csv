@@ -1,0 +1,4 @@
+task_id,split,task_type,scenario,score,numeric_accuracy,json_compliance,status,agent_status,model_calls,prompt_tokens,completion_tokens,seconds,error_types
+val_t0001,val,T1_mean_rank,normal,100.0,1.0,1.0,ok,ok,2,2948,782,31.43,
+val_t0002,val,T2_std_stability,missing_values,93.75,1.0,1.0,ok,ok,2,2701,560,21.84,data_not_reported
+val_t0003,val,T3_diff_compare,duplicates,93.75,1.0,1.0,ok,ok,2,3152,976,39.16,data_not_reported

@@ -1,0 +1,83 @@
+{
+  "group": "C",
+  "experiment": "rsi",
+  "mode": "full",
+  "initial_version": "v0",
+  "final_version": "v3",
+  "final_val_score": 78.88,
+  "baseline_val_score": 75.82,
+  "accepted_rounds": [
+    3
+  ],
+  "rejected_rounds": [
+    1,
+    2
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "status": "ok",
+      "opt_score": 86.54,
+      "best_val_score": 75.82,
+      "candidate_val_score": 64.49,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加检查和报告数据处理数量的要求，确保结论正确性",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：64.49 < 75.82 + 1.0"
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "opt_score": 86.54,
+      "best_val_score": 75.82,
+      "candidate_val_score": 71.1,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增强数据处理步骤的检查和报告，确保数值计算准确性和结论正确性",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：71.1 < 75.82 + 1.0"
+      ]
+    },
+    {
+      "round": 3,
+      "status": "ok",
+      "opt_score": 85.43,
+      "best_val_score": 75.82,
+      "candidate_val_score": 78.88,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加对数据处理数量的明确检查和报告要求，确保结论正确性",
+      "validation_problems": [],
+      "accepted": true,
+      "reasons": [
+        "val 从 75.82 提升到 78.88（≥ +1.0），成本与校验均通过"
+      ]
+    }
+  ],
+  "total_model_calls": 680,
+  "total_tokens": {
+    "prompt": 1203136,
+    "completion": 286956
+  },
+  "wall_seconds": 10851.2,
+  "test_split_touched": true,
+  "test": {
+    "n": 20,
+    "mean_score": 66.51,
+    "accuracy": 0.5,
+    "model_calls": 54,
+    "tokens": 117586,
+    "wall_seconds": 816.4,
+    "harness_version": "v3"
+  },
+  "optimization_calls": 3
+}

@@ -1,0 +1,41 @@
+{
+  "group": "A",
+  "harness_path": "agent/harness/v0.json",
+  "harness_version": "v0",
+  "harness_sha256": "f4437dcac1410109765bc0decc2045af2f44497bf27dffb6907fe772ab81ab3b",
+  "mode": "debug",
+  "index_seed": 20261226,
+  "n_index_cases": 12,
+  "split_filter": "all",
+  "task_ids": [
+    "opt_t0001",
+    "opt_t0002",
+    "opt_t0003",
+    "opt_t0004",
+    "opt_t0005",
+    "opt_t0006",
+    "val_t0001",
+    "val_t0002",
+    "val_t0003",
+    "test_t0001",
+    "test_t0002",
+    "test_t0003"
+  ],
+  "accuracy_threshold": 80.0,
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "budget": {
+    "max_model_calls_per_task": 4,
+    "wall_timeout_seconds": 300,
+    "max_total_model_calls": 20000
+  },
+  "started_at": "2026-12-26T17:49:20",
+  "wall_seconds": 486.2,
+  "notes": ""
+}

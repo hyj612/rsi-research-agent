@@ -1,0 +1,35 @@
+{
+  "task_id": "opt_t0032",
+  "split": "opt",
+  "task_type": "T2_std_stability",
+  "scenario": "missing_values",
+  "expected": {
+    "method_stds": {
+      "Baseline": 0.022517,
+      "Fusion": 0.006553,
+      "Genos": 0.030102
+    },
+    "most_stable_method": "Fusion"
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_stds.*"
+    ],
+    "exact": [
+      "most_stable_method"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 18,
+    "dup_removed": 0,
+    "missing_skipped": 2,
+    "valid_counts": {
+      "Baseline": 6,
+      "Fusion": 5,
+      "Genos": 5
+    },
+    "data_status": "ok"
+  }
+}

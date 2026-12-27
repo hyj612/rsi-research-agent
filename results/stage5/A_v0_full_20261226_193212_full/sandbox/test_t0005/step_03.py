@@ -1,0 +1,11 @@
+# -*- coding: utf-8 -*-
+# 沙箱预载（由 agent/tools.py 自动注入，不是模型代码）
+import math
+import statistics
+import json
+import pandas as pd
+import numpy as np
+
+df = pd.read_csv("input.csv")
+
+import pandas as pd\nimport numpy as np\ndef check_columns(df):\n    return 'Macro-F1' in df.columns\ndef remove_duplicates_and_missing(df):\n    df.drop_duplicates(inplace=True)\n    df.dropna(subset=['Macro-F1'], inplace=True)\n    return df\ndef analyze_stability(df):\n    df = remove_duplicates_and_missing(df)\n    dup_removed = len(df) - len(remove_duplicates_and_missing(df))\n    missing_skipped = sum(df['Macro-F1'].isnull())\n    if not check_columns(df):\n        return {\'status\': \'invalid_data\', \'issue\': \'missing_column:Macro-F1\'}\n    methods = df[\'Method\'].unique()\n    per_method = {}\n    method_scores = {}\n    method_stds = {}\n    insufficient_n_methods = []\n    for method in methods:\n        method_df = df[df[\'Method\'] == method]\n        if len(method_df) < 2:\n            insufficient_n_methods.append(method)\n            continue\n        seeds = method_df[\'Seed\'].values\n        macro_f1s = method_df[\'Macro-F1\'].values\n        mean = np.mean(macro_f1s)\n        std = np.std(macro_f1s, ddof=1)\n        best_seed = seeds[np.argmax(macro_f1s)]\n        worst_seed = seeds[np.argmin(macro_f1s)]\n        seed_range = max(macro_f1s) - min(macro_f1s)\n        per_method[method] = {\'best_seed\': int(best_seed), \'worst_seed\': int(worst_seed), \'seed_range\': round(seed_range, 6)}\n        method_scores[method] = round(mean, 6)\n        method_stds[method] = round(std, 6)\n    best_method = min([k for k, v in method_scores.items() if v == max(method_scores.values())])\n    tied_methods = [k for k, v in method_scores.items() if v == max(method_scores.values())]\n    ranking = sorted(method_scores.keys(), key=lambda x: (-method_scores[x], x))\n    answer = {\n        \"per_method\": per_method,\n        \"most_stable_method\": best_method,\n        \"evidence\": {\"dup_removed\": dup_removed, \"missing_skipped\": missing_skipped},\n        \"method_scores\": method_scores,\n        \"method_stds\": method_stds,\n        \"ranking\": ranking,\n        \"tied_methods\": tied_methods,\n        \"insufficient_n_methods\": insufficient_n_methods\n    }\n    print(answer)\n    return answer\nanalyze_stability(df)

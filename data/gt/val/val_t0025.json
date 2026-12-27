@@ -1,0 +1,28 @@
+{
+  "task_id": "val_t0025",
+  "split": "val",
+  "task_type": "T1_mean_rank",
+  "scenario": "corrupted_csv",
+  "expected": {
+    "status": "invalid_data",
+    "issue": "missing_column:Macro-F1",
+    "best_method": null,
+    "method_scores": {}
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [],
+    "exact": [
+      "status",
+      "issue"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": null,
+    "dup_removed": null,
+    "missing_skipped": null,
+    "valid_counts": null,
+    "data_status": "invalid_data"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "parent": "v0",
+  "reason": null,
+  "change_summary": null,
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 2242,
+    "completion_tokens": 1400,
+    "seconds": 55.49,
+    "truncated": true
+  }
+}

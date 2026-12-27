@@ -1,0 +1,62 @@
+# 全局唯一配置源：所有阶段的可调参数只允许出现在这里，禁止散落硬编码
+project:
+  name: rsi_research_agent
+  version: stage1
+  seed: 20261226            # 全局随机种子（数据生成、Agent 解码之外的唯一随机源）
+
+paths:
+  data_dir: data
+  csv_dir: data/csv
+  task_dir: data/tasks
+  gt_dir: data/gt
+  index_file: data/index.json
+  results_dir: results
+
+model:
+  name: Qwen2.5-14B-Instruct
+  path: /home/test1/models/Qwen2.5-14B-Instruct
+  dtype: bfloat16
+  device_map: single        # single -> {"": 0}（实测 27.5 tok/s，优于双卡 auto 的 19.7）
+  use_kernels: false        # transformers 5.x 必须关闭，否则去 HF Hub 拉 rotary kernel 导致卡死
+  offline: true             # HF_HUB_OFFLINE=1
+  do_sample: false          # 贪心解码，等价 temperature=0
+  temperature: 0
+  max_new_tokens: 1024       # 实测 192 会截断长输出
+  seed: 1234
+
+budget:
+  max_model_calls_per_task: 4
+  wall_timeout_seconds: 300
+  max_total_model_calls: 20000
+
+dataset:
+  mode: debug               # debug | full
+  scales:
+    debug:
+      n_cases: 12
+      splits: {opt: 6, val: 3, test: 3}
+    full:
+      n_cases: 90
+      splits: {opt: 45, val: 25, test: 20}   # 与 EXPERIMENT_PROTOCOL 冻结值一致
+  methods: [Baseline, Genos, Fusion]
+  method_base: {Baseline: 0.800, Genos: 0.872, Fusion: 0.842}
+  noise_std: 0.020
+  f1_range: [0.60, 0.95]
+  seeds: [42, 123, 2026, 3407, 666, 777, 888, 999]
+  n_seeds_range: [3, 6]
+  f1_decimals: 4
+  gt_permissions: "0600"
+  coverage:
+    full:  {require_per_split: true,  task_types: 6, scenarios: 7}
+    debug: {require_per_split: false, task_types: 6, scenarios: 7}
+
+scoring:
+  numeric_tolerance: 0.005      # 绝对误差容忍（百分制外的原始数值）
+  accuracy_threshold: 80.0      # 任务"正确"的分数阈值
+
+rsi:
+  rounds: 3                 # 与 EXPERIMENT_PROTOCOL §4 冻结值一致
+  accept_val_delta: 1.0     # val 平均分至少提升 1 分才接受候选
+  max_token_ratio: 1.5      # 候选 token 不得超过当前 best 的 1.5 倍
+  max_optimizer_calls_per_round: 40   # 单轮"自我修改"调用上限（只计优化器调用，评测调用不计入）
+  max_optimizer_calls_total: 120      # 全流程优化器调用上限，超出即熔断

@@ -1,0 +1,15 @@
+{
+  "task_id": "val_t0022",
+  "split": "val",
+  "task_type": "T4_best_method",
+  "scenario": "normal",
+  "csv_path": "data/csv/val/val_c0022.csv",
+  "question": "请找出表现最好的方法。若出现并列最优，tied_methods 需列出全部并列方法，best_method 取并列方法中字典序最小者。输出字段：best_method、tied_methods、method_scores。",
+  "required_fields": [
+    "best_method",
+    "tied_methods",
+    "method_scores"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

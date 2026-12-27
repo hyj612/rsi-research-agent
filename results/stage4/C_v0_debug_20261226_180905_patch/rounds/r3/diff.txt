@@ -1,0 +1,15 @@
+--- vv0/guidance
++++ vv3/guidance
+@@ -2,6 +2,7 @@
+ 2. 数据可能含完全重复的记录、Macro-F1 缺失的行、以及有效样本不足 2 个的方法。请在 answer 的 evidence 字段中如实报告 {"dup_removed": <因完全重复而删除的行数>, "missing_skipped": <因 Macro-F1 缺失而跳过的行数>}，数量必须与你实际代码的处理一致。
+-3. 统计口径：方法均值 mean；稳定性用样本标准差（ddof=1）；两个方法均值完全相等才算并列，并列时 best_method 取方法名字典序最小者；极差 = 最大值 - 最小值。
+-4. 排名按均值从高到低，均值相同按方法名字典序。
+-5. answer 是一个扁平 JSON：顶层放【必须输出的字段】+ evidence；此外若信息可得，请一并给出 method_scores、best_mean、tied_methods、insufficient_n_methods（有效样本数 < 2 的方法列表）。
+-6. 字段格式必须严格：method_scores / method_stds 的值是数字本身（例如 {"Genos": 0.900000}），不能是 {mean, std} 之类对象；per_method 的值是 {"best_seed": int, "worst_seed": int, "seed_range": 数字}；所有数值保留 6 位小数，键名与方法名必须与数据完全一致，不要输出 NaN。
+-7. 提交最终答案前必须自查一致性：best_method 必须等于 ranking 的第一个元素（有并列时取并列中字典序最小者）；method_scores 中的最大值方法必须与 best_method 一致；tied_methods 必须包含 best_method。若不一致，先改对再提交。
++3. 在开始任何计算之前，确保检查数据完整性：如果数据中存在缺失值或重复行，请在 evidence 字段中准确报告这些情况。
++4. 统计口径：方法均值 mean；稳定性用样本标准差（ddof=1）；两个方法均值完全相等才算并列，并列时 best_method 取方法名字典序最小者；极差 = 最大值 - 最小值。
++5. 排名按均值从高到低，均值相同按方法名字典序。
++6. answer 是一个扁平 JSON：顶层放【必须输出的字段】+ evidence；此外若信息可得，请一并给出 method_scores、best_mean、tied_methods、insufficient_n_methods（有效样本数 < 2 的方法列表）。
++7. 字段格式必须严格：method_scores / method_stds 的值是数字本身（例如 {"Genos": 0.900000}），不能是 {mean, std} 之类对象；per_method 的值是 {"best_seed": int, "worst_seed": int, "seed_range": 数字}；所有数值保留 6 位小数，键名与方法名必须与数据完全一致，不要输出 NaN。
++8. 提交最终答案前必须自查一致性：best_method 必须等于 ranking 的第一个元素（有并列时取并列中字典序最小者）；method_scores 中的最大值方法必须与 best_method 一致；tied_methods 必须包含 best_method。若不一致，先改对再提交。

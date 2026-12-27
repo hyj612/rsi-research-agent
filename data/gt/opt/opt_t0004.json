@@ -1,0 +1,40 @@
+{
+  "task_id": "opt_t0004",
+  "split": "opt",
+  "task_type": "T4_best_method",
+  "scenario": "unbalanced_seeds",
+  "expected": {
+    "best_method": "Genos",
+    "tied_methods": [
+      "Genos"
+    ],
+    "method_scores": {
+      "Baseline": 0.8025,
+      "Fusion": 0.8336,
+      "Genos": 0.8631
+    }
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*"
+    ],
+    "exact": [
+      "best_method"
+    ],
+    "unordered": [
+      "tied_methods"
+    ]
+  },
+  "meta": {
+    "n_rows": 11,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 3,
+      "Fusion": 5,
+      "Genos": 3
+    },
+    "data_status": "ok"
+  }
+}

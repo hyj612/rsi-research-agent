@@ -1,0 +1,39 @@
+{
+  "task_id": "val_t0006",
+  "split": "val",
+  "task_type": "T6_conclusion",
+  "scenario": "duplicates",
+  "expected": {
+    "best_method": "Genos",
+    "best_mean": 0.865183,
+    "mean_gap": 0.0129,
+    "has_tie": false,
+    "tied_methods": [
+      "Genos"
+    ],
+    "insufficient_n_methods": []
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "mean_gap",
+      "best_mean"
+    ],
+    "exact": [
+      "best_method",
+      "has_tie"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 20,
+    "dup_removed": 2,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 6,
+      "Fusion": 6,
+      "Genos": 6
+    },
+    "data_status": "ok"
+  }
+}

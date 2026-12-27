@@ -1,0 +1,10 @@
+Method,Seed,Macro-F1
+Baseline,42,0.8088
+Baseline,123,0.7817
+Baseline,2026,0.7929
+Genos,42,0.8973
+Genos,123,0.8802
+Genos,2026,0.8753
+Fusion,42,0.8407
+Fusion,123,0.8498
+Fusion,2026,0.8718

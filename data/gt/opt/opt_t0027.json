@@ -1,0 +1,43 @@
+{
+  "task_id": "opt_t0027",
+  "split": "opt",
+  "task_type": "T3_diff_compare",
+  "scenario": "duplicates",
+  "expected": {
+    "method_scores": {
+      "Baseline": 0.7911,
+      "Fusion": 0.834533,
+      "Genos": 0.8666
+    },
+    "pairwise_diffs": {
+      "Baseline|Fusion": 0.043433,
+      "Baseline|Genos": 0.0755,
+      "Fusion|Genos": 0.032067
+    },
+    "max_diff_pair": "Baseline|Genos",
+    "max_diff": 0.0755
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*",
+      "pairwise_diffs.*",
+      "max_diff"
+    ],
+    "exact": [
+      "max_diff_pair"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 12,
+    "dup_removed": 3,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 3,
+      "Fusion": 3,
+      "Genos": 3
+    },
+    "data_status": "ok"
+  }
+}

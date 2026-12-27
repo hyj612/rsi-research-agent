@@ -1,0 +1,40 @@
+{
+  "task_id": "test_t0010",
+  "split": "test",
+  "task_type": "T4_best_method",
+  "scenario": "missing_values",
+  "expected": {
+    "best_method": "Genos",
+    "tied_methods": [
+      "Genos"
+    ],
+    "method_scores": {
+      "Baseline": 0.79744,
+      "Fusion": 0.844375,
+      "Genos": 0.865
+    }
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*"
+    ],
+    "exact": [
+      "best_method"
+    ],
+    "unordered": [
+      "tied_methods"
+    ]
+  },
+  "meta": {
+    "n_rows": 15,
+    "dup_removed": 0,
+    "missing_skipped": 2,
+    "valid_counts": {
+      "Baseline": 5,
+      "Fusion": 4,
+      "Genos": 4
+    },
+    "data_status": "ok"
+  }
+}

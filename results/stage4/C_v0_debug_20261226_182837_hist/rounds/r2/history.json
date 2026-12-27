@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v1",
+    "candidate": "v1",
+    "changed_fields": [
+      "guidance"
+    ],
+    "change_summary": "增加检查数据完整性的步骤，并明确要求上报数据处理数量",
+    "diff_excerpt": "+3. 在开始任何计算之前，确保检查并报告数据处理的数量。如果发现数据损坏（如缺少必要的列），应立即返回 {\"status\": \"invalid_data\", \"issue\": \"损坏的数据\"}。\n+4. 统计口径：方法均值 mean；稳定性用样本标准差（ddof=1）；两个方法均值完全相等才算并列，并列时 best_method 取方法名字典序最小者；极差 = 最大值 - 最小值。\n+5. 排名按均值从高到低，均值相同按方法名字典序。\n+6. answer 是一个扁平 JSON：顶层放【必须输出的字段】+ evidence；此外若信息可得，请一并给出 method_scores、best_mean、tied_methods、insufficient_n_methods（有效样本数 < 2 的方法列表）。\n+7. 字段格式必须严格：method_scores / method_stds 的",
+    "rejected_reasons": [
+      "val 提升不足：87.5 < 95.83 + 1.0"
+    ]
+  }
+]

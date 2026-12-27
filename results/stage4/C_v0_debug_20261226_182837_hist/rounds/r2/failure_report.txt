@@ -1,0 +1,33 @@
+本批共 6 题，平均 85.42 分，低于 80.0 分的有 2 题。
+
+分任务类型平均分：
+- T1_mean_rank（均值排名）：1 题，平均 100.0
+- T2_std_stability（稳定性(标准差)）：1 题，平均 68.75
+- T3_diff_compare（两两差异比较）：1 题，平均 93.75
+- T4_best_method（最优方法与并列）：1 题，平均 100.0
+- T5_seed_stability（最优/最差种子与极差）：1 题，平均 100.0
+- T6_conclusion（实验结论与领先幅度）：1 题，平均 50.0
+
+错误类型统计：
+- 未上报数据处理数量（data_not_reported）：2 次
+- 结论事实错误（conclusion_fact_wrong）：1 次
+- 未识别损坏数据（invalid_data_not_reported）：1 次
+
+失败模式（错误类型 × 任务类型）：
+- 稳定性(标准差) 的「结论事实错误」出现 1 次；涉及字段：most_stable_method×1
+    · opt_t0002（含缺失值）模型给出：'Baseline'
+- 稳定性(标准差) 的「未上报数据处理数量」出现 1 次；涉及字段：missing_skipped×1
+    · opt_t0002（含缺失值）模型给出：0
+- 两两差异比较 的「未上报数据处理数量」出现 1 次；涉及字段：dup_removed×1
+    · opt_t0003（含重复行）模型给出：0
+- 实验结论与领先幅度 的「未识别损坏数据」出现 1 次；涉及字段：无具体字段
+    · opt_t0006（表头损坏）模型给出：{'status': 'valid_data', 'issue': ''}
+
+未达标任务的原始记录（摘要）：
+- opt_t0002｜T2_std_stability｜含缺失值｜68.75 分｜状态 ok｜错误 conclusion_fact_wrong,data_not_reported
+    · 结论事实错误（字段 most_stable_method，模型给出 'Baseline'）
+    · 未上报数据处理数量（字段 missing_skipped，模型给出 0）
+    · 答案片段：{"method_stds": {"Baseline": 0.020276, "Fusion": 0.018576, "Genos": 0.016047}, "most_stable_method": "Baseline", "evidence": {"dup_removed": 0, "missing_skipped": 0}, "method_scores": {"Baseline": 0.7983, "Fusion": 0.833
+- opt_t0006｜T6_conclusion｜表头损坏｜50.0 分｜状态 ok｜错误 invalid_data_not_reported
+    · 未识别损坏数据
+    · 答案片段：{"status": "valid_data", "issue": "", "dup_removed": 12, "missing_skipped": 0, "method_scores": {"Baseline": 0.8134, "Fusion": 0.853675, "Genos": 0.879425}, "method_stds": {"Baseline": 0.009730707408337133, "Fusion": 0.0

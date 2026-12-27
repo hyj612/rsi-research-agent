@@ -1,0 +1,14 @@
+{
+  "task_id": "val_t0014",
+  "split": "val",
+  "task_type": "T2_std_stability",
+  "scenario": "ties",
+  "csv_path": "data/csv/val/val_c0014.csv",
+  "question": "请比较各实验方法在不同随机种子下的稳定性，使用样本标准差（sample standard deviation, ddof=1）度量。输出字段：method_stds（方法名→样本标准差）、most_stable_method（标准差最小的方法）。",
+  "required_fields": [
+    "method_stds",
+    "most_stable_method"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

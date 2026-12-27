@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "parent": "v0",
+  "reason": "针对未上报数据处理数量和结论事实错误的问题，加强数据处理步骤的检查和报告要求，同时明确数值计算的准确性要求",
+  "change_summary": "增强数据处理步骤的检查和报告，确保数值计算准确性和结论正确性",
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 3430,
+    "completion_tokens": 588,
+    "seconds": 22.33,
+    "truncated": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "val_t0019",
+  "split": "val",
+  "task_type": "T1_mean_rank",
+  "scenario": "unbalanced_seeds",
+  "csv_path": "data/csv/val/val_c0019.csv",
+  "question": "请分析各实验方法的平均 Macro-F1 表现，给出按平均值从高到低的方法排名。输出字段：method_scores（方法名→平均值）、ranking（方法名数组）、best_method。",
+  "required_fields": [
+    "method_scores",
+    "ranking",
+    "best_method"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

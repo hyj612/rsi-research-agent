@@ -1,0 +1,39 @@
+{
+  "task_id": "test_t0012",
+  "split": "test",
+  "task_type": "T6_conclusion",
+  "scenario": "unbalanced_seeds",
+  "expected": {
+    "best_method": "Genos",
+    "best_mean": 0.85756,
+    "mean_gap": 0.004877,
+    "has_tie": false,
+    "tied_methods": [
+      "Genos"
+    ],
+    "insufficient_n_methods": []
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "mean_gap",
+      "best_mean"
+    ],
+    "exact": [
+      "best_method",
+      "has_tie"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 14,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 3,
+      "Fusion": 6,
+      "Genos": 5
+    },
+    "data_status": "ok"
+  }
+}

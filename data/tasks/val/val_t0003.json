@@ -1,0 +1,16 @@
+{
+  "task_id": "val_t0003",
+  "split": "val",
+  "task_type": "T3_diff_compare",
+  "scenario": "single_valid_sample",
+  "csv_path": "data/csv/val/val_c0003.csv",
+  "question": "请比较不同方法之间的性能差异：给出各方法平均 Macro-F1，以及两两方法平均值的绝对差值中最大的一对。输出字段：method_scores、pairwise_diffs（键为按方法名字典序用 '|' 连接的一对，值为绝对差值）、max_diff_pair（与 pairwise_diffs 的键一致）、max_diff。",
+  "required_fields": [
+    "method_scores",
+    "pairwise_diffs",
+    "max_diff_pair",
+    "max_diff"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

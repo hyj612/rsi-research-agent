@@ -1,0 +1,47 @@
+=== 2026-12-26 19:32:12 生成 full 数据 ===
+[OK] mode=full cases=90 splits={'opt': 45, 'val': 25, 'test': 20}
+[OK] index -> /home/test1/rsi_research_agent/data/index.json
+
+=== 校验结果：12/12 通过，0 失败 ===
+  [PASS] index 存在  (/home/test1/rsi_research_agent/data/index.json)
+  [PASS] CSV/任务/GT 文件齐全  (缺失 0 个: [])
+  [PASS] CSV sha256 与 index 一致  (不一致 0 个)
+  [PASS] 每个 CSV 只被一个任务使用  (重复使用 [])
+  [PASS] CSV/任务/GT 与 split 一致（无跨集合）  ([])
+  [PASS] 任务文件不泄露 GT  ([])
+  [PASS] 每个 split 至少 6 类任务  ({'opt': 6, 'val': 6, 'test': 6})
+  [PASS] 每个 split 至少 7 类场景  ({'opt': 7, 'val': 7, 'test': 7})
+  [PASS] GT 权限为 0o600  ([])
+  [PASS] GT 结构完整  ([])
+  [PASS] GT 可由 CSV 复算一致  ([])
+  [PASS] 任务类型/场景枚举合法  ([])
+=== 2026-12-26 19:32:12 Group A ===
+=== 2026-12-26 20:38:08 Group B ===
+=== 2026-12-26 21:43:55 Group C ===
+A=results/stage5/A_v0_full_20261226_193212_full
+B=results/stage5/B_v0_full_20261226_203808_full
+C=results/stage5/C_v0_full_20261226_214355_full
+=== 2026-12-26 23:51:53 三组对照 ===
+# 三组对照（test 集，冻结后统一评价）
+
+阈值：80.0 分；test 题数：20
+
+| 组 | 均分 | 95% CI | 达标率 | 数值准确率 | JSON合规 | 调用/题 | token(输入+输出) |
+|---|---|---|---|---|---|---|---|
+| A | 57.42 | [36.5, 76.5] | 0.45 | 0.83 | 0.6 | 3.05 | 112099+27009 |
+| B | 79.06 | [66.29, 89.67] | 0.6 | 0.79 | 0.9 | 3.1 | 114744+25334 |
+| C | 57.42 | [36.5, 76.5] | 0.45 | 0.83 | 0.6 | 3.05 | 112674+27589 |
+
+## C 组 RSI 轨迹
+
+- 最终版本：v0；接受轮次：[]
+- 各轮 opt 均分：[85.98, 86.54, 85.98]
+- 各轮 val（best→候选）：[(None, None), (None, None), (None, None)]
+
+## 真实性核查
+
+- 沙箱越权被拦次数：A=1，B=0，C(test)=0
+- 最终 Harness 泄漏扫描问题：无
+
+WROTE /home/test1/rsi_research_agent/results/stage5/comparison.json
+=== 2026-12-26 23:51:54 ALL DONE ===

@@ -1,0 +1,13 @@
+task_id,split,task_type,scenario,score,numeric_accuracy,json_compliance,status,agent_status,model_calls,prompt_tokens,completion_tokens,seconds,error_types
+opt_t0001,opt,T1_mean_rank,normal,100.0,1.0,1.0,ok,ok,2,2761,616,23.45,
+opt_t0002,opt,T2_std_stability,missing_values,93.75,1.0,1.0,ok,ok,2,2752,631,23.46,data_not_reported
+opt_t0003,opt,T3_diff_compare,duplicates,100.0,1.0,1.0,ok,ok,2,2846,628,23.36,
+opt_t0004,opt,T4_best_method,unbalanced_seeds,100.0,1.0,1.0,ok,ok,2,2722,698,25.93,
+opt_t0005,opt,T5_seed_stability,ties,100.0,1.0,1.0,ok,ok,2,3023,875,32.51,
+opt_t0006,opt,T6_conclusion,corrupted_csv,0.0,,0.0,empty_output,budget_exhausted,4,8530,2312,86.08,empty_output
+val_t0001,val,T1_mean_rank,normal,100.0,1.0,1.0,ok,ok,4,7642,1569,58.7,
+val_t0002,val,T2_std_stability,missing_values,93.75,1.0,1.0,ok,ok,2,2973,725,26.99,data_not_reported
+val_t0003,val,T3_diff_compare,duplicates,93.75,1.0,1.0,ok,ok,2,3060,868,32.24,data_not_reported
+test_t0001,test,T1_mean_rank,unbalanced_seeds,100.0,1.0,1.0,ok,ok,3,5737,1560,58.09,
+test_t0002,test,T2_std_stability,ties,68.75,1.0,1.0,ok,ok,3,5436,1373,51.17,conclusion_fact_wrong;data_miscount
+test_t0003,test,T3_diff_compare,single_valid_sample,100.0,1.0,1.0,ok,ok,3,5892,1644,61.25,

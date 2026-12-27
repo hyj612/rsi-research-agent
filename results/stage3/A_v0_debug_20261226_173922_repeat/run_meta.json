@@ -1,0 +1,30 @@
+{
+  "group": "A",
+  "harness_path": "agent/harness/v0.json",
+  "harness_version": "v0",
+  "harness_sha256": "e607f6ecd577fb9ee32a6fd1f82512e077f08903e83b5a4cee555010092d29d0",
+  "mode": "debug",
+  "index_seed": 20261226,
+  "n_index_cases": 12,
+  "split_filter": "all",
+  "task_ids": [
+    "opt_t0001"
+  ],
+  "accuracy_threshold": 80.0,
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "budget": {
+    "max_model_calls_per_task": 4,
+    "wall_timeout_seconds": 300,
+    "max_total_model_calls": 20000
+  },
+  "started_at": "2026-12-26T17:39:22",
+  "wall_seconds": 24.1,
+  "notes": ""
+}

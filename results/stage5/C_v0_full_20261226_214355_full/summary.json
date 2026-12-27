@@ -1,0 +1,76 @@
+{
+  "group": "C",
+  "experiment": "rsi",
+  "mode": "full",
+  "initial_version": "v0",
+  "final_version": "v0",
+  "final_val_score": 75.82,
+  "baseline_val_score": null,
+  "accepted_rounds": [],
+  "rejected_rounds": [
+    1,
+    2,
+    3
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "status": "budget_exhausted",
+      "opt_score": 85.98,
+      "best_val_score": null,
+      "candidate_val_score": null,
+      "changed_fields": null,
+      "change_summary": null,
+      "validation_problems": null,
+      "accepted": false,
+      "reasons": [
+        "本轮模型调用 115 超过上限 60，中止该轮"
+      ]
+    },
+    {
+      "round": 2,
+      "status": "budget_exhausted",
+      "opt_score": 86.54,
+      "best_val_score": null,
+      "candidate_val_score": null,
+      "changed_fields": null,
+      "change_summary": null,
+      "validation_problems": null,
+      "accepted": false,
+      "reasons": [
+        "本轮模型调用 115 超过上限 60，中止该轮"
+      ]
+    },
+    {
+      "round": 3,
+      "status": "budget_exhausted",
+      "opt_score": 85.98,
+      "best_val_score": null,
+      "candidate_val_score": null,
+      "changed_fields": null,
+      "change_summary": null,
+      "validation_problems": null,
+      "accepted": false,
+      "reasons": [
+        "本轮模型调用 115 超过上限 60，中止该轮"
+      ]
+    }
+  ],
+  "total_model_calls": 476,
+  "total_tokens": {
+    "prompt": 830739,
+    "completion": 203616
+  },
+  "wall_seconds": 7667.1,
+  "test_split_touched": true,
+  "test": {
+    "n": 20,
+    "mean_score": 57.42,
+    "accuracy": 0.45,
+    "model_calls": 61,
+    "tokens": 140263,
+    "wall_seconds": 1039.4,
+    "harness_version": "v0"
+  },
+  "optimization_calls": 345
+}

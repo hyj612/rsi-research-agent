@@ -1,0 +1,55 @@
+{
+  "task_id": "opt_t0035",
+  "split": "opt",
+  "task_type": "T5_seed_stability",
+  "scenario": "ties",
+  "expected": {
+    "per_method": {
+      "Baseline": {
+        "best_seed": 123,
+        "worst_seed": 2026,
+        "seed_range": 0.0955
+      },
+      "Fusion": {
+        "best_seed": 2026,
+        "worst_seed": 3407,
+        "seed_range": 0.0536
+      },
+      "Genos": {
+        "best_seed": 2026,
+        "worst_seed": 3407,
+        "seed_range": 0.0536
+      }
+    },
+    "most_stable_method": "Fusion",
+    "method_scores": {
+      "Baseline": 0.8026,
+      "Fusion": 0.869725,
+      "Genos": 0.869725
+    }
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*",
+      "per_method.*.seed_range",
+      "per_method.*.best_seed",
+      "per_method.*.worst_seed"
+    ],
+    "exact": [
+      "most_stable_method"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 12,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 4,
+      "Fusion": 4,
+      "Genos": 4
+    },
+    "data_status": "ok"
+  }
+}

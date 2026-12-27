@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "parent": "v0",
+  "reason": "解决未上报数据处理数量和未识别损坏数据的问题",
+  "change_summary": "增加检查数据完整性的步骤，并明确要求上报数据处理数量",
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 2331,
+    "completion_tokens": 537,
+    "seconds": 20.55,
+    "truncated": false
+  }
+}

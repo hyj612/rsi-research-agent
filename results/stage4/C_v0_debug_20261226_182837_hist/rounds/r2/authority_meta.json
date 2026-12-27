@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "parent": "v0",
+  "reason": "针对未上报数据处理数量和未识别损坏数据的问题，强化指导语句，确保模型正确处理这些问题",
+  "change_summary": "加强了关于数据处理数量的上报和数据完整性检查的要求",
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 2385,
+    "completion_tokens": 555,
+    "seconds": 21.98,
+    "truncated": false
+  }
+}

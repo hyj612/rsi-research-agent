@@ -1,0 +1,14 @@
+{
+  "task_id": "opt_t0005",
+  "split": "opt",
+  "task_type": "T5_seed_stability",
+  "scenario": "ties",
+  "csv_path": "data/csv/opt/opt_c0005.csv",
+  "question": "请分析各方法在不同随机种子下的稳定性：对每个方法给出表现最好和最差的种子及其极差，并指出整体最稳定的方法。输出字段：per_method（方法名→{best_seed, worst_seed, seed_range}）、most_stable_method、method_scores。",
+  "required_fields": [
+    "per_method",
+    "most_stable_method"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

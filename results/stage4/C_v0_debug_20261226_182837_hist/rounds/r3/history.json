@@ -1,0 +1,27 @@
+[
+  {
+    "version": "v1",
+    "candidate": "v1",
+    "changed_fields": [
+      "guidance"
+    ],
+    "change_summary": "增加检查数据完整性的步骤，并明确要求上报数据处理数量",
+    "diff_excerpt": "+3. 在开始任何计算之前，确保检查并报告数据处理的数量。如果发现数据损坏（如缺少必要的列），应立即返回 {\"status\": \"invalid_data\", \"issue\": \"损坏的数据\"}。\n+4. 统计口径：方法均值 mean；稳定性用样本标准差（ddof=1）；两个方法均值完全相等才算并列，并列时 best_method 取方法名字典序最小者；极差 = 最大值 - 最小值。\n+5. 排名按均值从高到低，均值相同按方法名字典序。\n+6. answer 是一个扁平 JSON：顶层放【必须输出的字段】+ evidence；此外若信息可得，请一并给出 method_scores、best_mean、tied_methods、insufficient_n_methods（有效样本数 < 2 的方法列表）。\n+7. 字段格式必须严格：method_scores / method_stds 的",
+    "rejected_reasons": [
+      "val 提升不足：87.5 < 95.83 + 1.0"
+    ]
+  },
+  {
+    "version": "v2",
+    "candidate": "v2",
+    "changed_fields": [
+      "guidance"
+    ],
+    "change_summary": "加强了关于数据处理数量的上报和数据完整性检查的要求",
+    "diff_excerpt": "+2. 数据可能含完全重复的记录、Macro-F1 缺失的行、以及有效样本不足 2 个的方法。请在 answer 的 evidence 字段中如实报告 {\"dup_removed\": <因完全重复而删除的行数>, \"missing_skipped\": <因 Macro-F1 缺失而跳过的行数>}，数量必须与你实际代码的处理一致。务必确保这些数量准确反映数据处理情况。\n+3. 如果发现数据损坏（如表头缺失或列名不匹配），应立即返回 {\"status\": \"invalid_data\", \"issue\": \"corrupted_data\"}，并停止进一步分析。\n+4. 统计口径：方法均值 mean；稳定性用样本标准差（ddof=1）；两个方法均值完全相等才算并列，并列时 best_method 取方法名字典序最小者；极差 = 最大值 - 最小值。\n+5. 排名按均值从高到低，均值相同按方法名字典",
+    "rejected_reasons": [
+      "val 提升不足：78.45 < 95.83 + 1.0",
+      "成本超限：19424 > 1.5 × 11119"
+    ]
+  }
+]

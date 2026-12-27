@@ -1,0 +1,15 @@
+{
+  "task_id": "test_t0012",
+  "split": "test",
+  "task_type": "T6_conclusion",
+  "scenario": "unbalanced_seeds",
+  "csv_path": "data/csv/test/test_c0012.csv",
+  "question": "请基于统计结果给出实验结论：表现最好的方法、它相对次优方法的平均 Macro-F1 领先幅度、是否存在并列最优。输出字段：best_method、mean_gap、has_tie。",
+  "required_fields": [
+    "best_method",
+    "mean_gap",
+    "has_tie"
+  ],
+  "output_format": "json_object",
+  "notes": "数据可能包含缺失值、完全重复的记录或样本不足的方法；请在证据（evidence）中报告你的处理方式，不要编造数值。"
+}

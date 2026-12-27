@@ -1,0 +1,42 @@
+{
+  "task_id": "val_t0013",
+  "split": "val",
+  "task_type": "T1_mean_rank",
+  "scenario": "unbalanced_seeds",
+  "expected": {
+    "method_scores": {
+      "Baseline": 0.804333,
+      "Fusion": 0.85328,
+      "Genos": 0.87928
+    },
+    "ranking": [
+      "Genos",
+      "Fusion",
+      "Baseline"
+    ],
+    "best_method": "Genos"
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*"
+    ],
+    "exact": [
+      "best_method"
+    ],
+    "unordered": [
+      "ranking"
+    ]
+  },
+  "meta": {
+    "n_rows": 13,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 3,
+      "Fusion": 5,
+      "Genos": 5
+    },
+    "data_status": "ok"
+  }
+}

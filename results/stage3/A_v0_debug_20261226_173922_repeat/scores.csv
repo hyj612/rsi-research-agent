@@ -1,0 +1,2 @@
+task_id,split,task_type,scenario,score,numeric_accuracy,json_compliance,status,agent_status,model_calls,prompt_tokens,completion_tokens,seconds,error_types
+opt_t0001,opt,T1_mean_rank,normal,100.0,1.0,1.0,ok,ok,2,2761,616,23.9,

@@ -1,0 +1,60 @@
+{
+  "group": "A",
+  "harness_version": "v0",
+  "mode": "debug",
+  "n_tasks": 1,
+  "overall": {
+    "n": 1,
+    "mean_score": 100.0,
+    "min_score": 100.0,
+    "max_score": 100.0,
+    "above_threshold": 1
+  },
+  "by_task_type": {
+    "T1_mean_rank": {
+      "n": 1,
+      "mean_score": 100.0,
+      "min_score": 100.0,
+      "max_score": 100.0,
+      "above_threshold": 1
+    }
+  },
+  "by_scenario": {
+    "normal": {
+      "n": 1,
+      "mean_score": 100.0,
+      "min_score": 100.0,
+      "max_score": 100.0,
+      "above_threshold": 1
+    }
+  },
+  "by_split": {
+    "opt": {
+      "n": 1,
+      "mean_score": 100.0,
+      "min_score": 100.0,
+      "max_score": 100.0,
+      "above_threshold": 1
+    }
+  },
+  "agent_status_counts": {
+    "ok": 1
+  },
+  "cost": {
+    "model_calls": 2,
+    "prompt_tokens": 2761,
+    "completion_tokens": 616,
+    "generation_seconds": 23.9,
+    "wall_seconds": 24.1
+  },
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "started_at": "2026-12-26T17:39:22",
+  "finished_at": "2026-12-26T17:39:57"
+}

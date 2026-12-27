@@ -1,0 +1,30 @@
+=== [1/3] conda create 2026-12-26T15:03:20+08:00 ===
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+=== [2/3] pip base 2026-12-26T15:03:27+08:00 ===
+=== [3/3] pip install deps 2026-12-26T15:03:33+08:00 ===
+Downloading nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 1.0 MB/s  0:00:03
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading typer-0.29.5-py3-none-any.whl (124 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 1.4 MB/s  0:00:00
+Downloading markdown_it_py-4.4.0-py3-none-any.whl (100 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: nvidia-nvjitlink, nvidia-cusparselt-cu13, mpmath, cuda-toolkit, tzdata, typing-extensions, truststore, triton, tqdm, tomlkit, tabulate, sympy, shellingham, safetensors, rpds-py, regex, pyyaml, pyparsing, pygments, psutil, pillow, nvidia-nvtx, nvidia-nccl-cu13, nvidia-cusparse, nvidia-cufile, nvidia-cufft, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, nvidia-cuda-cccl, numpy, networkx, mdurl, MarkupSafe, kiwisolver, idna, hf-xet, h11, fsspec, fonttools, filelock, cycler, cuda-pathfinder, click, attrs, annotated-types, annotated-doc, typing-inspection, scipy, referencing, python-dateutil, pydantic-core, nvidia-nvshmem-cu13, nvidia-cublas, markdown-it-py, jinja2, httpcore2, cuda-bindings, contourpy, anyio, rich, pydantic, pandas, nvidia-cusolver, nvidia-cudnn-cu13, matplotlib, jsonschema-specifications, httpx2, typer, torch, jsonschema, huggingface-hub, tokenizers, kernels, accelerate, transformers
+
+Successfully installed MarkupSafe-3.0.4 accelerate-1.16.0 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 click-8.5.1 contourpy-1.3.3 cuda-bindings-13.5.1 cuda-pathfinder-1.10.2 cuda-toolkit-13.2.2 cycler-0.12.1 filelock-4.7.0 fonttools-4.69.1 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.2 httpx2-2.18.2 huggingface-hub-2.8.0 idna-3.22 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kernels-0.19.3 kiwisolver-1.5.1 markdown-it-py-4.4.0 matplotlib-3.11.2 mdurl-0.1.2 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 nvidia-cublas-13.4.3.11 nvidia-cuda-cccl-13.3.5.0.6 nvidia-cuda-cupti-13.2.86 nvidia-cuda-nvrtc-13.2.86 nvidia-cuda-runtime-13.2.86 nvidia-cudnn-cu13-9.28.1.4 nvidia-cufft-12.2.0.57 nvidia-cufile-1.17.1.22 nvidia-cusolver-12.2.0.11 nvidia-cusparse-12.7.10.12 nvidia-cusparselt-cu13-0.8.1.post1 nvidia-nccl-cu13-2.32.3 nvidia-nvjitlink-13.5.79 nvidia-nvshmem-cu13-3.8.0 nvidia-nvtx-13.2.86 pandas-3.1.2 pillow-13.0.0 psutil-7.2.2 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.1 pyparsing-3.3.4 python-dateutil-4.0.0 pyyaml-6.0.5 referencing-0.37.0 regex-2026.12.25 rich-15.0.0 rpds-py-2026.9.1 safetensors-0.8.0 scipy-1.17.1 shellingham-1.5.4 sympy-1.14.0 tabulate-0.10.0 tokenizers-0.23.3 tomlkit-0.15.3 torch-2.16.0 tqdm-4.70.2 transformers-5.27.1 triton-3.9.0 truststore-0.10.5 typer-0.29.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6
+=== versions 2026-12-26T15:32:51+08:00 ===
+<stdin>:5: DeprecationWarning: Accessing jsonschema.__version__ is deprecated and will be removed in a future release. Use importlib.metadata directly to query for jsonschema's version.
+torch 2.16.0+cu132 cuda 13.2 avail True ndev 2
+transformers 5.27.1
+pandas 3.1.2 numpy 2.4.6 scipy 1.17.1
+pydantic 2.14.4 jsonschema 4.26.0 matplotlib 3.11.2
+=== DONE 2026-12-26T15:32:54+08:00 ===

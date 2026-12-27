@@ -1,0 +1,13 @@
+{
+  "version": "v3",
+  "parent": "v0",
+  "reason": "针对未上报数据处理数量和未识别损坏数据的问题，强化数据检查和处理数量上报的要求",
+  "change_summary": "在 guidance 中增加数据检查和处理数量上报的具体要求",
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 2465,
+    "completion_tokens": 552,
+    "seconds": 21.68,
+    "truncated": false
+  }
+}

@@ -1,0 +1,39 @@
+[信息] 模型加载中：/home/test1/models/Qwen2.5-14B-Instruct
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   0%|          | 1/579 [00:00<02:25,  3.98it/s]Loading weights:   0%|          | 2/579 [00:00<02:47,  3.44it/s]Loading weights:   2%|▏         | 10/579 [00:00<00:27, 20.42it/s]Loading weights:   4%|▍         | 22/579 [00:00<00:12, 44.10it/s]Loading weights:   5%|▌         | 30/579 [00:00<00:10, 52.09it/s]Loading weights:   7%|▋         | 42/579 [00:01<00:08, 66.73it/s]Loading weights:   9%|▉         | 54/579 [00:01<00:06, 77.45it/s]Loading weights:  11%|█▏        | 66/579 [00:01<00:05, 85.67it/s]Loading weights:  13%|█▎        | 78/579 [00:01<00:05, 90.41it/s]Loading weights:  15%|█▌        | 88/579 [00:01<00:05, 87.87it/s]Loading weights:  18%|█▊        | 102/579 [00:01<00:04, 97.42it/s]Loading weights:  20%|█▉        | 114/579 [00:01<00:04, 99.16it/s]Loading weights:  22%|██▏       | 125/579 [00:01<00:04, 97.74it/s]Loading weights:  23%|██▎       | 136/579 [00:01<00:04, 100.59it/s]Loading weights:  26%|██▌       | 149/579 [00:02<00:04, 103.03it/s]Loading weights:  28%|██▊       | 161/579 [00:02<00:04, 103.51it/s]Loading weights:  30%|██▉       | 173/579 [00:02<00:03, 104.03it/s]Loading weights:  32%|███▏      | 185/579 [00:02<00:03, 103.70it/s]Loading weights:  34%|███▍      | 196/579 [00:02<00:03, 99.66it/s] Loading weights:  36%|███▌      | 209/579 [00:02<00:03, 103.22it/s]Loading weights:  38%|███▊      | 221/579 [00:02<00:03, 104.09it/s]Loading weights:  40%|████      | 233/579 [00:02<00:03, 104.74it/s]Loading weights:  42%|████▏     | 245/579 [00:02<00:03, 104.99it/s]Loading weights:  44%|████▍     | 256/579 [00:03<00:03, 100.26it/s]Loading weights:  46%|████▋     | 268/579 [00:03<00:03, 100.99it/s]Loading weights:  49%|████▊     | 281/579 [00:03<00:02, 104.51it/s]Loading weights:  51%|█████     | 293/579 [00:03<00:02, 106.05it/s]Loading weights:  53%|█████▎    | 305/579 [00:03<00:02, 105.37it/s]Loading weights:  55%|█████▍    | 317/579 [00:03<00:02, 102.88it/s]Loading weights:  57%|█████▋    | 329/579 [00:03<00:02, 102.80it/s]Loading weights:  59%|█████▊    | 340/579 [00:03<00:02, 101.72it/s]Loading weights:  61%|██████    | 353/579 [00:04<00:02, 106.75it/s]Loading weights:  63%|██████▎   | 365/579 [00:04<00:02, 106.44it/s]Loading weights:  65%|██████▌   | 377/579 [00:04<00:01, 104.14it/s]Loading weights:  67%|██████▋   | 389/579 [00:04<00:01, 104.65it/s]Loading weights:  69%|██████▉   | 400/579 [00:04<00:01, 101.46it/s]Loading weights:  71%|███████▏  | 413/579 [00:04<00:01, 105.14it/s]Loading weights:  73%|███████▎  | 425/579 [00:04<00:01, 104.95it/s]Loading weights:  75%|███████▌  | 437/579 [00:04<00:01, 102.73it/s]Loading weights:  78%|███████▊  | 449/579 [00:04<00:01, 95.17it/s] Loading weights:  80%|███████▉  | 462/579 [00:05<00:01, 100.58it/s]Loading weights:  82%|████████▏ | 474/579 [00:05<00:01, 101.95it/s]Loading weights:  84%|████████▍ | 486/579 [00:05<00:00, 99.18it/s] Loading weights:  86%|████████▌ | 498/579 [00:05<00:00, 99.56it/s]Loading weights:  88%|████████▊ | 510/579 [00:05<00:00, 100.70it/s]Loading weights:  90%|█████████ | 522/579 [00:05<00:00, 102.19it/s]Loading weights:  92%|█████████▏| 534/579 [00:05<00:00, 100.46it/s]Loading weights:  94%|█████████▍| 546/579 [00:05<00:00, 100.59it/s]Loading weights:  96%|█████████▋| 558/579 [00:06<00:00, 101.85it/s]Loading weights:  98%|█████████▊| 570/579 [00:06<00:00, 103.20it/s]Loading weights: 100%|██████████| 579/579 [00:06<00:00, 93.81it/s] 
+[信息] 模型加载完成 11.5s，显存 27.5GB (device0 peak)
+[v0] 1/12 opt_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 25.5s
+[v0] 2/12 opt_t0002 | T2_std_stability | missing_values ... score=100.0   [OK ] calls=4 47.2s
+[v0] 3/12 opt_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 29.6s
+[v0] 4/12 opt_t0004 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 33.3s
+[v0] 5/12 opt_t0005 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 39.8s
+[v0] 6/12 opt_t0006 | T6_conclusion | corrupted_csv ... score=0.0     [LOW] calls=2 40.2s
+[v0] 7/12 val_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 31.1s
+[v0] 8/12 val_t0002 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 22.5s
+[v0] 9/12 val_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 38.9s
+[v0] 10/12 test_t0001 | T1_mean_rank | unbalanced_seeds ... score=0.0     [LOW] calls=2 52.8s
+[v0] 11/12 test_t0002 | T2_std_stability | ties ... score=100.0   [OK ] calls=2 24.4s
+[v0] 12/12 test_t0003 | T3_diff_compare | single_valid_sample ... score=0.0     [LOW] calls=2 48.9s
+
+================================================================
+组=B harness=v0 n=12 平均分=73.44 达标(>=80.0)=9/12
+调用=26 tokens=39078+10945 生成耗时=430.43s
+
+分任务类型：
+  T1_mean_rank       n=3 mean=66.67
+  T2_std_stability   n=3 mean=97.92
+  T3_diff_compare    n=3 mean=62.5
+  T4_best_method     n=1 mean=100.0
+  T5_seed_stability  n=1 mean=100.0
+  T6_conclusion      n=1 mean=0.0
+
+分场景：
+  corrupted_csv        n=1 mean=0.0
+  duplicates           n=2 mean=93.75
+  missing_values       n=2 mean=96.88
+  normal               n=2 mean=100.0
+  single_valid_sample  n=1 mean=0.0
+  ties                 n=2 mean=100.0
+  unbalanced_seeds     n=2 mean=50.0
+
+产出目录：/home/test1/rsi_research_agent/results/stage5/B_v0_debug_20261226_190451_bfull
+================================================================

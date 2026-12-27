@@ -1,0 +1,47 @@
+{
+  "best_version": "v0",
+  "best_harness_sha256": "ddf339d81db0707180f18a0b44f81193e0415638ca7d5b9bc6fc685cf62d4c00",
+  "best_val_score": 75.82,
+  "best_val_tokens": 155421,
+  "rounds": [
+    {
+      "round": 1,
+      "status": "budget_exhausted",
+      "optimization_calls": 115,
+      "budget_cap": 60,
+      "opt_score": 85.98,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "本轮模型调用 115 超过上限 60，中止该轮"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "status": "budget_exhausted",
+      "optimization_calls": 115,
+      "budget_cap": 60,
+      "opt_score": 86.54,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "本轮模型调用 115 超过上限 60，中止该轮"
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "status": "budget_exhausted",
+      "optimization_calls": 115,
+      "budget_cap": 60,
+      "opt_score": 85.98,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "本轮模型调用 115 超过上限 60，中止该轮"
+        ]
+      }
+    }
+  ]
+}

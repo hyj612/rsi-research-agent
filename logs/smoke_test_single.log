@@ -1,0 +1,47 @@
+[p1_instruct] 27 tok / 1.51s (17.9 tok/s)
+模型消融实验是一种通过有目的地移除或简化模型的组件来评估每个组件对整体性能影响的研究方法。
+------------------------------------------------------------
+[p2_json] 43 tok / 1.56s (27.5 tok/s)
+{"best_method": "Genos", "best_score": 0.87, "mean_score": 0.8333333333333333}
+------------------------------------------------------------
+[p3_csv_reasoning] 192 tok / 6.99s (27.5 tok/s)
+从给定的数据来看，我们可以观察到不同方法在不同随机种子下的Macro-F1得分。为了确定哪种方法表现最好，我们需要比较所有方法的平均Macro-F1得分。
+
+具体来说，我们需要计算每个方法的平均Macro-F1得分：
+
+1. **Baseline** 方法的平均Macro-F1得分：
+   \[
+   \text{Average Macro-F1 (Baseline)} = \frac{0.801 + 0.812}{2} = 0.8065
+   \]
+
+2. **Genos** 方法的平均Macro-F1得分：
+   \[
+   \text{Average Macro-F1 (Genos)} = \frac{0.865 + 0.871}{2} = 0.868
+   \]
+
+3. **Fusion** 方法的平均Macro-F1得分：
+   \[
+   \text{Average
+------------------------------------------------------------
+{
+  "timestamp": "2026-12-26T16:29:41",
+  "model_path": "/home/test1/models/Qwen2.5-14B-Instruct",
+  "device_map": "single",
+  "torch": "2.16.0+cu132",
+  "cuda": "13.2",
+  "transformers": "5.27.1",
+  "gpu_names": [
+    "NVIDIA RTX PRO 5000 72GB Blackwell",
+    "NVIDIA RTX PRO 5000 72GB Blackwell"
+  ],
+  "load_seconds": 8.0,
+  "dtype": "torch.bfloat16",
+  "param_devices": {
+    "cuda:0": 579
+  },
+  "peak_mem_gb": {
+    "0": 27.6,
+    "1": 0.0
+  }
+}
+SAVED /home/test1/rsi_research_agent/results/stage0/smoke_test_single.json

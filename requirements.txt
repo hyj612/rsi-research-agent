@@ -1,0 +1,17 @@
+# 实测环境：Ubuntu 22.04 / Python 3.11 / 单卡 RTX PRO 5000 72GB / CUDA 13.2
+# 安装：pip install -r requirements.txt
+# 注意：torch 请按你的 CUDA 版本选择官方 wheel（本项目用 CUDA 13.2 对应的默认 wheel）
+torch==2.16.0
+transformers==5.27.1
+accelerate==1.16.0
+tokenizers==0.23.3
+safetensors==0.8.0
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+pydantic==2.14.4
+jsonschema==4.26.0
+PyYAML==6.0.5
+matplotlib==3.11.2
+tabulate==0.10.0
+markdown-it-py==4.4.0

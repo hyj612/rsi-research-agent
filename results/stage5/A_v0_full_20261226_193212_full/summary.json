@@ -1,0 +1,152 @@
+{
+  "group": "A",
+  "harness_version": "v0",
+  "mode": "full",
+  "n_tasks": 90,
+  "overall": {
+    "n": 90,
+    "mean_score": 76.74,
+    "min_score": 0.0,
+    "max_score": 100.0,
+    "above_threshold": 60
+  },
+  "by_task_type": {
+    "T1_mean_rank": {
+      "n": 17,
+      "mean_score": 97.06,
+      "min_score": 50.0,
+      "max_score": 100.0,
+      "above_threshold": 16
+    },
+    "T2_std_stability": {
+      "n": 16,
+      "mean_score": 74.09,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 9
+    },
+    "T3_diff_compare": {
+      "n": 15,
+      "mean_score": 84.17,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 13
+    },
+    "T4_best_method": {
+      "n": 14,
+      "mean_score": 82.5,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 11
+    },
+    "T5_seed_stability": {
+      "n": 14,
+      "mean_score": 55.36,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 7
+    },
+    "T6_conclusion": {
+      "n": 14,
+      "mean_score": 62.74,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 4
+    }
+  },
+  "by_scenario": {
+    "corrupted_csv": {
+      "n": 3,
+      "mean_score": 16.67,
+      "min_score": 0.0,
+      "max_score": 50.0,
+      "above_threshold": 0
+    },
+    "duplicates": {
+      "n": 14,
+      "mean_score": 64.11,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 8
+    },
+    "missing_values": {
+      "n": 15,
+      "mean_score": 64.67,
+      "min_score": 0.0,
+      "max_score": 95.0,
+      "above_threshold": 8
+    },
+    "normal": {
+      "n": 15,
+      "mean_score": 97.33,
+      "min_score": 60.0,
+      "max_score": 100.0,
+      "above_threshold": 14
+    },
+    "single_valid_sample": {
+      "n": 14,
+      "mean_score": 58.81,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 5
+    },
+    "ties": {
+      "n": 15,
+      "mean_score": 91.25,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 13
+    },
+    "unbalanced_seeds": {
+      "n": 14,
+      "mean_score": 95.48,
+      "min_score": 60.0,
+      "max_score": 100.0,
+      "above_threshold": 12
+    }
+  },
+  "by_split": {
+    "opt": {
+      "n": 45,
+      "mean_score": 85.98,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 36
+    },
+    "test": {
+      "n": 20,
+      "mean_score": 57.42,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 9
+    },
+    "val": {
+      "n": 25,
+      "mean_score": 75.55,
+      "min_score": 0.0,
+      "max_score": 100.0,
+      "above_threshold": 15
+    }
+  },
+  "agent_status_counts": {
+    "budget_exhausted": 13,
+    "ok": 77
+  },
+  "cost": {
+    "model_calls": 246,
+    "prompt_tokens": 434617,
+    "completion_tokens": 105154,
+    "generation_seconds": 3914.07,
+    "wall_seconds": 3944.6
+  },
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "started_at": "2026-12-26T19:32:12",
+  "finished_at": "2026-12-26T20:38:07"
+}

@@ -1,0 +1,76 @@
+{
+  "group": "C",
+  "experiment": "rsi",
+  "mode": "debug",
+  "initial_version": "v0",
+  "final_version": "v0",
+  "final_val_score": 95.83,
+  "baseline_val_score": 95.83,
+  "accepted_rounds": [],
+  "rejected_rounds": [
+    1,
+    2,
+    3
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：68.75 < 95.83 + 1.0",
+        "成本超限：18616 > 1.5 × 11119"
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：68.75 < 95.83 + 1.0",
+        "成本超限：18616 > 1.5 × 11119"
+      ]
+    },
+    {
+      "round": 3,
+      "status": "ok",
+      "opt_score": 85.42,
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "changed_fields": [
+        "guidance"
+      ],
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "accepted": false,
+      "reasons": [
+        "val 提升不足：68.75 < 95.83 + 1.0",
+        "成本超限：18616 > 1.5 × 11119"
+      ]
+    }
+  ],
+  "total_model_calls": 75,
+  "total_tokens": {
+    "prompt": 121616,
+    "completion": 28133
+  },
+  "wall_seconds": 1103.7,
+  "test_split_touched": false,
+  "optimization_calls": 3
+}

@@ -1,0 +1,104 @@
+{
+  "best_version": "v0",
+  "best_harness_sha256": "ddf339d81db0707180f18a0b44f81193e0415638ca7d5b9bc6fc685cf62d4c00",
+  "best_val_score": 95.83,
+  "best_val_tokens": 11119,
+  "rounds": [
+    {
+      "round": 1,
+      "status": "ok",
+      "best_before": "v0",
+      "candidate": "v1",
+      "candidate_path": "rounds/r1/candidate_harness.json",
+      "opt_score": 85.42,
+      "opt_failed": 2,
+      "error_counts": {
+        "data_not_reported": 2,
+        "conclusion_fact_wrong": 1,
+        "invalid_data_not_reported": 1
+      },
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "best_val_tokens": 11119,
+      "candidate_val_tokens": 18616,
+      "changed_fields": [
+        "guidance"
+      ],
+      "reason": "解决未上报数据处理数量和未识别损坏数据的问题",
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "optimization_calls": 1,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "val 提升不足：68.75 < 95.83 + 1.0",
+          "成本超限：18616 > 1.5 × 11119"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "best_before": "v0",
+      "candidate": "v2",
+      "candidate_path": "rounds/r2/candidate_harness.json",
+      "opt_score": 85.42,
+      "opt_failed": 2,
+      "error_counts": {
+        "data_not_reported": 2,
+        "conclusion_fact_wrong": 1,
+        "invalid_data_not_reported": 1
+      },
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "best_val_tokens": 11119,
+      "candidate_val_tokens": 18616,
+      "changed_fields": [
+        "guidance"
+      ],
+      "reason": "解决未上报数据处理数量和未识别损坏数据的问题",
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "optimization_calls": 1,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "val 提升不足：68.75 < 95.83 + 1.0",
+          "成本超限：18616 > 1.5 × 11119"
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "status": "ok",
+      "best_before": "v0",
+      "candidate": "v3",
+      "candidate_path": "rounds/r3/candidate_harness.json",
+      "opt_score": 85.42,
+      "opt_failed": 2,
+      "error_counts": {
+        "data_not_reported": 2,
+        "conclusion_fact_wrong": 1,
+        "invalid_data_not_reported": 1
+      },
+      "best_val_score": 95.83,
+      "candidate_val_score": 68.75,
+      "best_val_tokens": 11119,
+      "candidate_val_tokens": 18616,
+      "changed_fields": [
+        "guidance"
+      ],
+      "reason": "解决未上报数据处理数量和未识别损坏数据的问题",
+      "change_summary": "增加检查数据完整性的步骤和明确数据处理数量的上报",
+      "validation_problems": [],
+      "optimization_calls": 1,
+      "decision": {
+        "accepted": false,
+        "reasons": [
+          "val 提升不足：68.75 < 95.83 + 1.0",
+          "成本超限：18616 > 1.5 × 11119"
+        ]
+      }
+    }
+  ]
+}

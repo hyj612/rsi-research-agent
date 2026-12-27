@@ -1,0 +1,6 @@
+{
+  "accepted": false,
+  "reasons": [
+    "校验器硬失败：模型没有输出可解析的 harness 字段"
+  ]
+}

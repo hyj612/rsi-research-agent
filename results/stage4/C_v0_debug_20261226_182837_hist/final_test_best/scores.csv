@@ -1,0 +1,4 @@
+task_id,split,task_type,scenario,score,numeric_accuracy,json_compliance,status,agent_status,model_calls,prompt_tokens,completion_tokens,seconds,error_types
+test_t0001,test,T1_mean_rank,unbalanced_seeds,100.0,1.0,1.0,ok,ok,3,5747,1560,62.46,
+test_t0002,test,T2_std_stability,ties,100.0,1.0,1.0,ok,ok,2,2780,614,23.87,
+test_t0003,test,T3_diff_compare,single_valid_sample,100.0,1.0,1.0,ok,ok,3,5956,1549,60.29,

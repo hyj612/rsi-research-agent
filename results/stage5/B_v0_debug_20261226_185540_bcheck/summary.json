@@ -1,0 +1,88 @@
+{
+  "group": "B",
+  "harness_version": "v0",
+  "mode": "debug",
+  "n_tasks": 3,
+  "overall": {
+    "n": 3,
+    "mean_score": 95.83,
+    "min_score": 93.75,
+    "max_score": 100.0,
+    "above_threshold": 3
+  },
+  "by_task_type": {
+    "T1_mean_rank": {
+      "n": 1,
+      "mean_score": 100.0,
+      "min_score": 100.0,
+      "max_score": 100.0,
+      "above_threshold": 1
+    },
+    "T2_std_stability": {
+      "n": 1,
+      "mean_score": 93.75,
+      "min_score": 93.75,
+      "max_score": 93.75,
+      "above_threshold": 1
+    },
+    "T3_diff_compare": {
+      "n": 1,
+      "mean_score": 93.75,
+      "min_score": 93.75,
+      "max_score": 93.75,
+      "above_threshold": 1
+    }
+  },
+  "by_scenario": {
+    "duplicates": {
+      "n": 1,
+      "mean_score": 93.75,
+      "min_score": 93.75,
+      "max_score": 93.75,
+      "above_threshold": 1
+    },
+    "missing_values": {
+      "n": 1,
+      "mean_score": 93.75,
+      "min_score": 93.75,
+      "max_score": 93.75,
+      "above_threshold": 1
+    },
+    "normal": {
+      "n": 1,
+      "mean_score": 100.0,
+      "min_score": 100.0,
+      "max_score": 100.0,
+      "above_threshold": 1
+    }
+  },
+  "by_split": {
+    "val": {
+      "n": 3,
+      "mean_score": 95.83,
+      "min_score": 93.75,
+      "max_score": 100.0,
+      "above_threshold": 3
+    }
+  },
+  "agent_status_counts": {
+    "ok": 3
+  },
+  "cost": {
+    "model_calls": 6,
+    "prompt_tokens": 8801,
+    "completion_tokens": 2242,
+    "generation_seconds": 87.13,
+    "wall_seconds": 87.9
+  },
+  "model": {
+    "name": "Qwen2.5-14B-Instruct",
+    "path": "/home/test1/models/Qwen2.5-14B-Instruct",
+    "dtype": "bfloat16",
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "device_map": "single"
+  },
+  "started_at": "2026-12-26T18:55:40",
+  "finished_at": "2026-12-26T18:57:18"
+}

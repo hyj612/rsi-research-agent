@@ -1,0 +1,483 @@
+{
+  "n_tasks": 45,
+  "n_failed": 10,
+  "mean_score": 86.54,
+  "threshold": 80.0,
+  "error_counts": {
+    "data_not_reported": 14,
+    "conclusion_fact_wrong": 7,
+    "numeric_mismatch": 7,
+    "schema_type_error": 2,
+    "empty_output": 2,
+    "numeric_missing": 1,
+    "invalid_data_not_reported": 1
+  },
+  "by_task_type": {
+    "T1_mean_rank": {
+      "n": 8,
+      "mean_score": 100.0
+    },
+    "T2_std_stability": {
+      "n": 8,
+      "mean_score": 84.38
+    },
+    "T3_diff_compare": {
+      "n": 8,
+      "mean_score": 89.06
+    },
+    "T4_best_method": {
+      "n": 7,
+      "mean_score": 100.0
+    },
+    "T5_seed_stability": {
+      "n": 7,
+      "mean_score": 85.71
+    },
+    "T6_conclusion": {
+      "n": 7,
+      "mean_score": 58.1
+    }
+  },
+  "patterns": [
+    {
+      "error_type": "data_not_reported",
+      "error_cn": "未上报数据处理数量",
+      "task_type": "T2_std_stability",
+      "task_type_cn": "稳定性(标准差)",
+      "count": 8,
+      "fields": {
+        "missing_skipped": 8
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0002",
+          "scenario": "missing_values",
+          "got": "0"
+        },
+        {
+          "task_id": "opt_t0008",
+          "scenario": "missing_values",
+          "got": "0"
+        }
+      ]
+    },
+    {
+      "error_type": "numeric_mismatch",
+      "error_cn": "数值算错",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 7,
+      "fields": {
+        "mean_gap": 6,
+        "best_mean": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0006",
+          "scenario": "single_valid_sample",
+          "got": "None"
+        },
+        {
+          "task_id": "opt_t0012",
+          "scenario": "single_valid_sample",
+          "got": "0.88197"
+        }
+      ]
+    },
+    {
+      "error_type": "data_not_reported",
+      "error_cn": "未上报数据处理数量",
+      "task_type": "T3_diff_compare",
+      "task_type_cn": "两两差异比较",
+      "count": 6,
+      "fields": {
+        "dup_removed": 6
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0003",
+          "scenario": "duplicates",
+          "got": "0"
+        },
+        {
+          "task_id": "opt_t0009",
+          "scenario": "duplicates",
+          "got": "0"
+        }
+      ]
+    },
+    {
+      "error_type": "conclusion_fact_wrong",
+      "error_cn": "结论事实错误",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 4,
+      "fields": {
+        "insufficient_n_methods": 3,
+        "tied_methods": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0006",
+          "scenario": "single_valid_sample",
+          "got": "[]"
+        },
+        {
+          "task_id": "opt_t0012",
+          "scenario": "single_valid_sample",
+          "got": "[]"
+        }
+      ]
+    },
+    {
+      "error_type": "conclusion_fact_wrong",
+      "error_cn": "结论事实错误",
+      "task_type": "T2_std_stability",
+      "task_type_cn": "稳定性(标准差)",
+      "count": 3,
+      "fields": {
+        "most_stable_method": 3
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0002",
+          "scenario": "missing_values",
+          "got": "'Baseline'"
+        },
+        {
+          "task_id": "opt_t0008",
+          "scenario": "missing_values",
+          "got": "'Baseline'"
+        }
+      ]
+    },
+    {
+      "error_type": "schema_type_error",
+      "error_cn": "字段类型错误",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 2,
+      "fields": {
+        "mean_gap": 2
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0006",
+          "scenario": "single_valid_sample",
+          "got": "None"
+        },
+        {
+          "task_id": "opt_t0042",
+          "scenario": "single_valid_sample",
+          "got": "None"
+        }
+      ]
+    },
+    {
+      "error_type": "empty_output",
+      "error_cn": "没有提交答案",
+      "task_type": "T5_seed_stability",
+      "task_type_cn": "最优/最差种子与极差",
+      "count": 1,
+      "fields": {},
+      "examples": [
+        {
+          "task_id": "opt_t0023",
+          "scenario": "ties",
+          "got": "None"
+        }
+      ]
+    },
+    {
+      "error_type": "empty_output",
+      "error_cn": "没有提交答案",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 1,
+      "fields": {},
+      "examples": [
+        {
+          "task_id": "opt_t0024",
+          "scenario": "single_valid_sample",
+          "got": "None"
+        }
+      ]
+    },
+    {
+      "error_type": "invalid_data_not_reported",
+      "error_cn": "未识别损坏数据",
+      "task_type": "T3_diff_compare",
+      "task_type_cn": "两两差异比较",
+      "count": 1,
+      "fields": {},
+      "examples": [
+        {
+          "task_id": "opt_t0045",
+          "scenario": "corrupted_csv",
+          "got": "{'status': 'valid_data', 'issue': ''}"
+        }
+      ]
+    },
+    {
+      "error_type": "numeric_missing",
+      "error_cn": "缺少数值字段",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 1,
+      "fields": {
+        "best_mean": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0036",
+          "scenario": "single_valid_sample",
+          "got": "None"
+        }
+      ]
+    }
+  ],
+  "failed_tasks": [
+    {
+      "task_id": "opt_t0002",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "score": 68.75,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "most_stable_method",
+          "got": "'Baseline'"
+        },
+        {
+          "type": "data_not_reported",
+          "field": "missing_skipped",
+          "got": "0"
+        }
+      ],
+      "answer_excerpt": "{\"method_stds\": {\"Baseline\": 0.020276, \"Fusion\": 0.018576, \"Genos\": 0.016047}, \"most_stable_method\": \"Baseline\", \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.7983, \"Fusion\": 0.833717, \"Genos\": 0.87268}, \"best_mean\": 0.87268, \"tied_methods\": [\"Baseline\"], \"insufficient_n_methods\": []}"
+    },
+    {
+      "task_id": "opt_t0006",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "score": 70.0,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "numeric_mismatch",
+        "schema_type_error"
+      ],
+      "errors": [
+        {
+          "type": "schema_type_error",
+          "field": "mean_gap",
+          "got": "None"
+        },
+        {
+          "type": "numeric_mismatch",
+          "field": "mean_gap",
+          "reason": "not_a_number",
+          "got": "None"
+        },
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "insufficient_n_methods",
+          "got": "[]"
+        }
+      ],
+      "answer_excerpt": "{\"best_method\": \"Genos\", \"mean_gap\": null, \"has_tie\": false, \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.8134, \"Fusion\": 0.8397, \"Genos\": 0.879425}, \"method_stds\": {\"Baseline\": 0.009731, \"Fusion\": null, \"Genos\": 0.021656}, \"best_mean\": 0.879425, \"tied_methods\": [\"Genos\"], \"insufficient_n_methods\": []}"
+    },
+    {
+      "task_id": "opt_t0008",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "score": 68.75,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "most_stable_method",
+          "got": "'Baseline'"
+        },
+        {
+          "type": "data_not_reported",
+          "field": "missing_skipped",
+          "got": "0"
+        }
+      ],
+      "answer_excerpt": "{\"method_stds\": {\"Baseline\": 0.024914, \"Fusion\": 0.005317, \"Genos\": 0.026648}, \"most_stable_method\": \"Baseline\", \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.7875, \"Fusion\": 0.84284, \"Genos\": 0.87806}, \"best_mean\": 0.87806, \"tied_methods\": [\"Baseline\"], \"insufficient_n_methods\": [], \"per_method_details\": {\"Baseline\": {\"best_seed\": 666, \"worst_seed\": 3407, \""
+    },
+    {
+      "task_id": "opt_t0012",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "score": 53.3333,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "numeric_mismatch"
+      ],
+      "errors": [
+        {
+          "type": "numeric_mismatch",
+          "field": "best_mean",
+          "got": "0.88197"
+        },
+        {
+          "type": "numeric_mismatch",
+          "field": "mean_gap",
+          "got": "0.03738"
+        },
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "insufficient_n_methods",
+          "got": "[]"
+        }
+      ],
+      "answer_excerpt": "{\"best_method\": \"Genos\", \"mean_gap\": 0.03738, \"has_tie\": false, \"method_scores\": {\"Baseline\": 0.8046, \"Fusion\": 0.842, \"Genos\": 0.88197}, \"method_stds\": {\"Baseline\": 0.014, \"Fusion\": 0.014, \"Genos\": 0.017}, \"best_mean\": 0.88197, \"tied_methods\": [\"Genos\"], \"insufficient_n_methods\": [], \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}}"
+    },
+    {
+      "task_id": "opt_t0023",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "score": 0.0,
+      "agent_status": "budget_exhausted",
+      "error_types": [
+        "empty_output"
+      ],
+      "errors": [
+        {
+          "type": "empty_output"
+        }
+      ],
+      "answer_excerpt": null
+    },
+    {
+      "task_id": "opt_t0024",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "score": 0.0,
+      "agent_status": "budget_exhausted",
+      "error_types": [
+        "empty_output"
+      ],
+      "errors": [
+        {
+          "type": "empty_output"
+        }
+      ],
+      "answer_excerpt": null
+    },
+    {
+      "task_id": "opt_t0032",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "score": 68.75,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "most_stable_method",
+          "got": "'Baseline'"
+        },
+        {
+          "type": "data_not_reported",
+          "field": "missing_skipped",
+          "got": "0"
+        }
+      ],
+      "answer_excerpt": "{\"method_stds\": {\"Baseline\": 0.022517, \"Fusion\": 0.006553, \"Genos\": 0.030102}, \"most_stable_method\": \"Baseline\", \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.7964, \"Fusion\": 0.8438, \"Genos\": 0.8767}, \"best_mean\": 0.8767, \"tied_methods\": [\"Baseline\"], \"insufficient_n_methods\": []}"
+    },
+    {
+      "task_id": "opt_t0036",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "score": 53.3333,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "numeric_mismatch",
+        "numeric_missing"
+      ],
+      "errors": [
+        {
+          "type": "numeric_missing",
+          "field": "best_mean"
+        },
+        {
+          "type": "numeric_mismatch",
+          "field": "mean_gap",
+          "got": "0.084183"
+        },
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "tied_methods",
+          "got": "<missing>"
+        }
+      ],
+      "answer_excerpt": "{\"best_method\": \"Genos\", \"mean_gap\": 0.084183, \"has_tie\": false, \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.796067, \"Fusion\": 0.8547, \"Genos\": 0.88025}, \"method_stds\": {\"Baseline\": 0.012132, \"Fusion\": null, \"Genos\": 0.026094}, \"insufficient_n_methods\": [\"Fusion\"], \"per_method\": {\"Baseline\": {\"best_seed\": 777, \"worst_seed\": 3407, \"seed_range\": 0.0319}, \"Ge"
+    },
+    {
+      "task_id": "opt_t0042",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "score": 70.0,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "numeric_mismatch",
+        "schema_type_error"
+      ],
+      "errors": [
+        {
+          "type": "schema_type_error",
+          "field": "mean_gap",
+          "got": "None"
+        },
+        {
+          "type": "numeric_mismatch",
+          "field": "mean_gap",
+          "reason": "not_a_number",
+          "got": "None"
+        },
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "insufficient_n_methods",
+          "got": "[]"
+        }
+      ],
+      "answer_excerpt": "{\"best_method\": \"Genos\", \"mean_gap\": null, \"has_tie\": false, \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.7938, \"Fusion\": 0.844, \"Genos\": 0.8547}, \"method_stds\": {\"Baseline\": 0.008968, \"Fusion\": null, \"Genos\": 0.023117}, \"best_mean\": 0.8547, \"tied_methods\": [\"Genos\"], \"insufficient_n_methods\": []}"
+    },
+    {
+      "task_id": "opt_t0045",
+      "task_type": "T3_diff_compare",
+      "scenario": "corrupted_csv",
+      "score": 50.0,
+      "agent_status": "ok",
+      "error_types": [
+        "invalid_data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "invalid_data_not_reported",
+          "got": "{'status': 'valid_data', 'issue': ''}"
+        }
+      ],
+      "answer_excerpt": "{\"status\": \"valid_data\", \"issue\": \"\", \"evidence\": {\"dup_removed\": -9, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.818133, \"Fusion\": 0.854167, \"Genos\": 0.894833}, \"method_stds\": {\"Baseline\": 0.024829, \"Fusion\": 0.009378, \"Genos\": 0.025666}, \"ranking\": [\"Genos\", \"Fusion\", \"Baseline\"], \"best_method\": \"Genos\", \"tied_methods\": [\"Genos\"], \"insufficient_n_methods\": [], \"pairwise_diffs\": {\"Geno"
+    }
+  ],
+  "note": "已剔除 Ground Truth 期望值，只含错误类型、出错字段与 Agent 自身输出片段。"
+}

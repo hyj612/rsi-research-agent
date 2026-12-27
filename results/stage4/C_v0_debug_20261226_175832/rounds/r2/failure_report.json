@@ -1,0 +1,149 @@
+{
+  "n_tasks": 6,
+  "n_failed": 2,
+  "mean_score": 85.42,
+  "threshold": 80.0,
+  "error_counts": {
+    "data_not_reported": 2,
+    "conclusion_fact_wrong": 1,
+    "invalid_data_not_reported": 1
+  },
+  "by_task_type": {
+    "T1_mean_rank": {
+      "n": 1,
+      "mean_score": 100.0
+    },
+    "T2_std_stability": {
+      "n": 1,
+      "mean_score": 68.75
+    },
+    "T3_diff_compare": {
+      "n": 1,
+      "mean_score": 93.75
+    },
+    "T4_best_method": {
+      "n": 1,
+      "mean_score": 100.0
+    },
+    "T5_seed_stability": {
+      "n": 1,
+      "mean_score": 100.0
+    },
+    "T6_conclusion": {
+      "n": 1,
+      "mean_score": 50.0
+    }
+  },
+  "patterns": [
+    {
+      "error_type": "conclusion_fact_wrong",
+      "error_cn": "结论事实错误",
+      "task_type": "T2_std_stability",
+      "task_type_cn": "稳定性(标准差)",
+      "count": 1,
+      "fields": {
+        "most_stable_method": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0002",
+          "scenario": "missing_values",
+          "got": "'Baseline'"
+        }
+      ]
+    },
+    {
+      "error_type": "data_not_reported",
+      "error_cn": "未上报数据处理数量",
+      "task_type": "T2_std_stability",
+      "task_type_cn": "稳定性(标准差)",
+      "count": 1,
+      "fields": {
+        "missing_skipped": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0002",
+          "scenario": "missing_values",
+          "got": "0"
+        }
+      ]
+    },
+    {
+      "error_type": "data_not_reported",
+      "error_cn": "未上报数据处理数量",
+      "task_type": "T3_diff_compare",
+      "task_type_cn": "两两差异比较",
+      "count": 1,
+      "fields": {
+        "dup_removed": 1
+      },
+      "examples": [
+        {
+          "task_id": "opt_t0003",
+          "scenario": "duplicates",
+          "got": "0"
+        }
+      ]
+    },
+    {
+      "error_type": "invalid_data_not_reported",
+      "error_cn": "未识别损坏数据",
+      "task_type": "T6_conclusion",
+      "task_type_cn": "实验结论与领先幅度",
+      "count": 1,
+      "fields": {},
+      "examples": [
+        {
+          "task_id": "opt_t0006",
+          "scenario": "corrupted_csv",
+          "got": "{'status': 'valid_data', 'issue': ''}"
+        }
+      ]
+    }
+  ],
+  "failed_tasks": [
+    {
+      "task_id": "opt_t0002",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "score": 68.75,
+      "agent_status": "ok",
+      "error_types": [
+        "conclusion_fact_wrong",
+        "data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "conclusion_fact_wrong",
+          "field": "most_stable_method",
+          "got": "'Baseline'"
+        },
+        {
+          "type": "data_not_reported",
+          "field": "missing_skipped",
+          "got": "0"
+        }
+      ],
+      "answer_excerpt": "{\"method_stds\": {\"Baseline\": 0.020276, \"Fusion\": 0.018576, \"Genos\": 0.016047}, \"most_stable_method\": \"Baseline\", \"evidence\": {\"dup_removed\": 0, \"missing_skipped\": 0}, \"method_scores\": {\"Baseline\": 0.7983, \"Fusion\": 0.833717, \"Genos\": 0.87268}, \"best_mean\": 0.87268, \"tied_methods\": [\"Baseline\"], \"insufficient_n_methods\": []}"
+    },
+    {
+      "task_id": "opt_t0006",
+      "task_type": "T6_conclusion",
+      "scenario": "corrupted_csv",
+      "score": 50.0,
+      "agent_status": "ok",
+      "error_types": [
+        "invalid_data_not_reported"
+      ],
+      "errors": [
+        {
+          "type": "invalid_data_not_reported",
+          "got": "{'status': 'valid_data', 'issue': ''}"
+        }
+      ],
+      "answer_excerpt": "{\"status\": \"valid_data\", \"issue\": \"\", \"dup_removed\": 12, \"missing_skipped\": 0, \"method_scores\": {\"Baseline\": 0.8134, \"Fusion\": 0.853675, \"Genos\": 0.879425}, \"method_stds\": {\"Baseline\": 0.009730707408337133, \"Fusion\": 0.013640472865703706, \"Genos\": 0.021656157707836066}, \"best_method\": \"Genos\", \"mean_gap\": 0.02575, \"tied_methods\": [\"Genos\"], \"insufficient_n_methods\": []}"
+    }
+  ],
+  "note": "已剔除 Ground Truth 期望值，只含错误类型、出错字段与 Agent 自身输出片段。"
+}

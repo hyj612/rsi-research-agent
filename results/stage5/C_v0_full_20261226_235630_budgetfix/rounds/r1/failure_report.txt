@@ -1,0 +1,70 @@
+本批共 45 题，平均 86.54 分，低于 80.0 分的有 10 题。
+
+分任务类型平均分：
+- T1_mean_rank（均值排名）：8 题，平均 100.0
+- T2_std_stability（稳定性(标准差)）：8 题，平均 84.38
+- T3_diff_compare（两两差异比较）：8 题，平均 89.06
+- T4_best_method（最优方法与并列）：7 题，平均 100.0
+- T5_seed_stability（最优/最差种子与极差）：7 题，平均 85.71
+- T6_conclusion（实验结论与领先幅度）：7 题，平均 58.1
+
+错误类型统计：
+- 未上报数据处理数量（data_not_reported）：14 次
+- 结论事实错误（conclusion_fact_wrong）：7 次
+- 数值算错（numeric_mismatch）：7 次
+- 字段类型错误（schema_type_error）：2 次
+- 没有提交答案（empty_output）：2 次
+- 缺少数值字段（numeric_missing）：1 次
+- 未识别损坏数据（invalid_data_not_reported）：1 次
+
+失败模式（错误类型 × 任务类型）：
+- 稳定性(标准差) 的「未上报数据处理数量」出现 8 次；涉及字段：missing_skipped×8
+    · opt_t0002（含缺失值）模型给出：0
+    · opt_t0008（含缺失值）模型给出：0
+- 实验结论与领先幅度 的「数值算错」出现 7 次；涉及字段：mean_gap×6、best_mean×1
+    · opt_t0006（某方法仅 1 个有效样本）模型给出：None
+    · opt_t0012（某方法仅 1 个有效样本）模型给出：0.88197
+- 两两差异比较 的「未上报数据处理数量」出现 6 次；涉及字段：dup_removed×6
+    · opt_t0003（含重复行）模型给出：0
+    · opt_t0009（含重复行）模型给出：0
+- 实验结论与领先幅度 的「结论事实错误」出现 4 次；涉及字段：insufficient_n_methods×3、tied_methods×1
+    · opt_t0006（某方法仅 1 个有效样本）模型给出：[]
+    · opt_t0012（某方法仅 1 个有效样本）模型给出：[]
+- 稳定性(标准差) 的「结论事实错误」出现 3 次；涉及字段：most_stable_method×3
+    · opt_t0002（含缺失值）模型给出：'Baseline'
+    · opt_t0008（含缺失值）模型给出：'Baseline'
+- 实验结论与领先幅度 的「字段类型错误」出现 2 次；涉及字段：mean_gap×2
+    · opt_t0006（某方法仅 1 个有效样本）模型给出：None
+    · opt_t0042（某方法仅 1 个有效样本）模型给出：None
+- 最优/最差种子与极差 的「没有提交答案」出现 1 次；涉及字段：无具体字段
+    · opt_t0023（存在并列）模型给出：None
+- 实验结论与领先幅度 的「没有提交答案」出现 1 次；涉及字段：无具体字段
+    · opt_t0024（某方法仅 1 个有效样本）模型给出：None
+- 两两差异比较 的「未识别损坏数据」出现 1 次；涉及字段：无具体字段
+    · opt_t0045（表头损坏）模型给出：{'status': 'valid_data', 'issue': ''}
+- 实验结论与领先幅度 的「缺少数值字段」出现 1 次；涉及字段：best_mean×1
+    · opt_t0036（某方法仅 1 个有效样本）模型给出：None
+
+未达标任务的原始记录（摘要）：
+- opt_t0002｜T2_std_stability｜含缺失值｜68.75 分｜状态 ok｜错误 conclusion_fact_wrong,data_not_reported
+    · 结论事实错误（字段 most_stable_method，模型给出 'Baseline'）
+    · 未上报数据处理数量（字段 missing_skipped，模型给出 0）
+    · 答案片段：{"method_stds": {"Baseline": 0.020276, "Fusion": 0.018576, "Genos": 0.016047}, "most_stable_method": "Baseline", "evidence": {"dup_removed": 0, "missing_skipped": 0}, "method_scores": {"Baseline": 0.7983, "Fusion": 0.833
+- opt_t0006｜T6_conclusion｜某方法仅 1 个有效样本｜70.0 分｜状态 ok｜错误 conclusion_fact_wrong,numeric_mismatch,schema_type_error
+    · 字段类型错误（字段 mean_gap，模型给出 None）
+    · 数值算错（字段 mean_gap，模型给出 None）
+    · 结论事实错误（字段 insufficient_n_methods，模型给出 []）
+    · 答案片段：{"best_method": "Genos", "mean_gap": null, "has_tie": false, "evidence": {"dup_removed": 0, "missing_skipped": 0}, "method_scores": {"Baseline": 0.8134, "Fusion": 0.8397, "Genos": 0.879425}, "method_stds": {"Baseline": 0
+- opt_t0008｜T2_std_stability｜含缺失值｜68.75 分｜状态 ok｜错误 conclusion_fact_wrong,data_not_reported
+    · 结论事实错误（字段 most_stable_method，模型给出 'Baseline'）
+    · 未上报数据处理数量（字段 missing_skipped，模型给出 0）
+    · 答案片段：{"method_stds": {"Baseline": 0.024914, "Fusion": 0.005317, "Genos": 0.026648}, "most_stable_method": "Baseline", "evidence": {"dup_removed": 0, "missing_skipped": 0}, "method_scores": {"Baseline": 0.7875, "Fusion": 0.842
+- opt_t0012｜T6_conclusion｜某方法仅 1 个有效样本｜53.3333 分｜状态 ok｜错误 conclusion_fact_wrong,numeric_mismatch
+    · 数值算错（字段 best_mean，模型给出 0.88197）
+    · 数值算错（字段 mean_gap，模型给出 0.03738）
+    · 结论事实错误（字段 insufficient_n_methods，模型给出 []）
+    · 答案片段：{"best_method": "Genos", "mean_gap": 0.03738, "has_tie": false, "method_scores": {"Baseline": 0.8046, "Fusion": 0.842, "Genos": 0.88197}, "method_stds": {"Baseline": 0.014, "Fusion": 0.014, "Genos": 0.017}, "best_mean": 
+- opt_t0023｜T5_seed_stability｜存在并列｜0.0 分｜状态 budget_exhausted｜错误 empty_output
+    · 没有提交答案
+- opt_t0024｜T6_conclusion｜某方法仅 1 个有效样本｜0.0 分｜状态 budget_exhausted｜错误 empty_output
+    · 没有提交答案

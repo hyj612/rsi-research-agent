@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "parent": "v0",
+  "reason": "解决未上报数据处理数量和结论事实错误的问题",
+  "change_summary": "增加检查和报告数据处理数量的要求，确保结论正确性",
+  "usage": {
+    "model_calls": 1,
+    "prompt_tokens": 3375,
+    "completion_tokens": 507,
+    "seconds": 19.36,
+    "truncated": false
+  }
+}

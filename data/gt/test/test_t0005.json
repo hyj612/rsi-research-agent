@@ -1,0 +1,55 @@
+{
+  "task_id": "test_t0005",
+  "split": "test",
+  "task_type": "T5_seed_stability",
+  "scenario": "duplicates",
+  "expected": {
+    "per_method": {
+      "Baseline": {
+        "best_seed": 666,
+        "worst_seed": 2026,
+        "seed_range": 0.0555
+      },
+      "Fusion": {
+        "best_seed": 123,
+        "worst_seed": 3407,
+        "seed_range": 0.0559
+      },
+      "Genos": {
+        "best_seed": 123,
+        "worst_seed": 2026,
+        "seed_range": 0.0243
+      }
+    },
+    "most_stable_method": "Genos",
+    "method_scores": {
+      "Baseline": 0.794633,
+      "Fusion": 0.8461,
+      "Genos": 0.882367
+    }
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*",
+      "per_method.*.seed_range",
+      "per_method.*.best_seed",
+      "per_method.*.worst_seed"
+    ],
+    "exact": [
+      "most_stable_method"
+    ],
+    "unordered": []
+  },
+  "meta": {
+    "n_rows": 21,
+    "dup_removed": 3,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 6,
+      "Fusion": 6,
+      "Genos": 6
+    },
+    "data_status": "ok"
+  }
+}

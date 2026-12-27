@@ -1,0 +1,42 @@
+{
+  "task_id": "test_t0001",
+  "split": "test",
+  "task_type": "T1_mean_rank",
+  "scenario": "ties",
+  "expected": {
+    "method_scores": {
+      "Baseline": 0.80985,
+      "Fusion": 0.86975,
+      "Genos": 0.86975
+    },
+    "ranking": [
+      "Fusion",
+      "Genos",
+      "Baseline"
+    ],
+    "best_method": "Fusion"
+  },
+  "comparison": {
+    "numeric_tolerance": 0.005,
+    "numeric": [
+      "method_scores.*"
+    ],
+    "exact": [
+      "best_method"
+    ],
+    "unordered": [
+      "ranking"
+    ]
+  },
+  "meta": {
+    "n_rows": 18,
+    "dup_removed": 0,
+    "missing_skipped": 0,
+    "valid_counts": {
+      "Baseline": 6,
+      "Fusion": 6,
+      "Genos": 6
+    },
+    "data_status": "ok"
+  }
+}

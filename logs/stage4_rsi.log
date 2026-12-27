@@ -1,0 +1,27 @@
+[信息] 加载模型 /home/test1/models/Qwen2.5-14B-Instruct
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   0%|          | 1/579 [00:00<02:35,  3.72it/s]Loading weights:   0%|          | 2/579 [00:00<03:01,  3.17it/s]Loading weights:   2%|▏         | 10/579 [00:00<00:30, 18.45it/s]Loading weights:   4%|▍         | 22/579 [00:00<00:13, 40.34it/s]Loading weights:   5%|▌         | 30/579 [00:00<00:11, 48.83it/s]Loading weights:   7%|▋         | 42/579 [00:01<00:08, 62.44it/s]Loading weights:   9%|▉         | 54/579 [00:01<00:07, 71.88it/s]Loading weights:  11%|█▏        | 66/579 [00:01<00:06, 78.87it/s]Loading weights:  13%|█▎        | 78/579 [00:01<00:05, 83.80it/s]Loading weights:  16%|█▌        | 90/579 [00:01<00:05, 88.06it/s]Loading weights:  18%|█▊        | 102/579 [00:01<00:05, 90.61it/s]Loading weights:  20%|█▉        | 114/579 [00:01<00:05, 92.27it/s]Loading weights:  22%|██▏       | 126/579 [00:01<00:04, 93.70it/s]Loading weights:  24%|██▍       | 138/579 [00:02<00:04, 94.74it/s]Loading weights:  26%|██▌       | 149/579 [00:02<00:04, 93.34it/s]Loading weights:  28%|██▊       | 162/579 [00:02<00:04, 96.71it/s]Loading weights:  30%|███       | 174/579 [00:02<00:04, 97.91it/s]Loading weights:  32%|███▏      | 186/579 [00:02<00:03, 98.29it/s]Loading weights:  34%|███▍      | 197/579 [00:02<00:04, 95.49it/s]Loading weights:  36%|███▋      | 210/579 [00:02<00:03, 97.47it/s]Loading weights:  38%|███▊      | 222/579 [00:02<00:03, 98.94it/s]Loading weights:  40%|████      | 234/579 [00:03<00:03, 99.42it/s]Loading weights:  42%|████▏     | 246/579 [00:03<00:03, 99.38it/s]Loading weights:  45%|████▍     | 258/579 [00:03<00:03, 99.95it/s]Loading weights:  47%|████▋     | 270/579 [00:03<00:03, 101.64it/s]Loading weights:  49%|████▊     | 282/579 [00:03<00:02, 103.02it/s]Loading weights:  51%|█████     | 294/579 [00:03<00:02, 103.79it/s]Loading weights:  53%|█████▎    | 306/579 [00:03<00:02, 104.63it/s]Loading weights:  55%|█████▍    | 318/579 [00:03<00:02, 103.98it/s]Loading weights:  57%|█████▋    | 330/579 [00:03<00:02, 103.71it/s]Loading weights:  59%|█████▉    | 342/579 [00:04<00:02, 103.18it/s]Loading weights:  61%|██████    | 354/579 [00:04<00:02, 103.14it/s]Loading weights:  63%|██████▎   | 366/579 [00:04<00:02, 103.63it/s]Loading weights:  65%|██████▌   | 378/579 [00:04<00:01, 104.31it/s]Loading weights:  67%|██████▋   | 390/579 [00:04<00:01, 103.94it/s]Loading weights:  69%|██████▉   | 402/579 [00:04<00:01, 103.84it/s]Loading weights:  72%|███████▏  | 414/579 [00:04<00:01, 103.03it/s]Loading weights:  74%|███████▎  | 426/579 [00:04<00:01, 103.16it/s]Loading weights:  76%|███████▌  | 438/579 [00:05<00:01, 103.60it/s]Loading weights:  78%|███████▊  | 449/579 [00:05<00:01, 100.57it/s]Loading weights:  79%|███████▉  | 460/579 [00:05<00:01, 99.25it/s] Loading weights:  82%|████████▏ | 474/579 [00:05<00:00, 106.47it/s]Loading weights:  84%|████████▍ | 486/579 [00:05<00:00, 105.33it/s]Loading weights:  86%|████████▌ | 498/579 [00:05<00:00, 105.06it/s]Loading weights:  88%|████████▊ | 510/579 [00:05<00:00, 104.27it/s]Loading weights:  90%|█████████ | 522/579 [00:05<00:00, 104.18it/s]Loading weights:  92%|█████████▏| 534/579 [00:05<00:00, 104.01it/s]Loading weights:  94%|█████████▍| 546/579 [00:06<00:00, 103.85it/s]Loading weights:  96%|█████████▋| 558/579 [00:06<00:00, 104.51it/s]Loading weights:  98%|█████████▊| 570/579 [00:06<00:00, 105.30it/s]Loading weights: 100%|██████████| 579/579 [00:06<00:00, 91.68it/s] 
+[信息] 加载完成 12.5s，27.5GB (device0 peak)
+[r0_val_best] 1/3 val_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 31.0s
+[r0_val_best] 2/3 val_t0002 | T2_std_stability | missing_values ... score=93.75   [OK ] calls=2 27.4s
+[r0_val_best] 3/3 val_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 41.9s
+[基线] v0 在 val（3 题）平均 95.83 分，token 11037
+
+===== 第 1 轮开始（当前 best v0，val 95.83 分）=====
+[r1_opt_best] 1/6 opt_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 26.9s
+[r1_opt_best] 2/6 opt_t0002 | T2_std_stability | missing_values ... score=68.75   [LOW] calls=2 23.4s
+[r1_opt_best] 3/6 opt_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 30.1s
+[r1_opt_best] 4/6 opt_t0004 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 32.2s
+[r1_opt_best] 5/6 opt_t0005 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 40.0s
+[r1_opt_best] 6/6 opt_t0006 | T6_conclusion | corrupted_csv ... score=50.0    [LOW] calls=3 48.5s
+[第 1 轮] opt 平均 85.42 分，未达标 2 题；错误类型 {'data_not_reported': 2, 'conclusion_fact_wrong': 1, 'invalid_data_not_reported': 1}
+[第 1 轮] 候选 v1 改动字段 []；校验 未通过：模型没有输出可解析的 harness 字段
+[第 1 轮] 校验失败，未进入 val 评估，直接拒绝
+[第 1 轮] ❌ 拒绝 v1，保留 v0：校验器硬失败：模型没有输出可解析的 harness 字段
+
+===== 第 2 轮开始（当前 best v0，val 95.83 分）=====
+[r2_opt_best] 1/6 opt_t0001 | T1_mean_rank | normal ... score=100.0   [OK ] calls=2 25.6s
+[r2_opt_best] 2/6 opt_t0002 | T2_std_stability | missing_values ... score=68.75   [LOW] calls=2 22.3s
+[r2_opt_best] 3/6 opt_t0003 | T3_diff_compare | duplicates ... score=93.75   [OK ] calls=2 30.5s
+[r2_opt_best] 4/6 opt_t0004 | T4_best_method | unbalanced_seeds ... score=100.0   [OK ] calls=2 34.2s
+[r2_opt_best] 5/6 opt_t0005 | T5_seed_stability | ties ... score=100.0   [OK ] calls=2 43.8s
+[r2_opt_best] 6/6 opt_t0006 | T6_conclusion | corrupted_csv ... 

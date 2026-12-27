@@ -1,0 +1,913 @@
+{
+  "mode": "full",
+  "seed": 20261226,
+  "config_path": "config.yaml",
+  "n_cases": 90,
+  "split_sizes": {
+    "opt": 45,
+    "val": 25,
+    "test": 20
+  },
+  "cases": [
+    {
+      "task_id": "opt_t0001",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0001.csv",
+      "csv_sha256": "cbcd1711de8fa9a6461c2e4b16478805c112cb48ca0af8e9fcb8e219e2722088",
+      "task_file": "data/tasks/opt/opt_t0001.json",
+      "gt_file": "data/gt/opt/opt_t0001.json"
+    },
+    {
+      "task_id": "opt_t0002",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0002.csv",
+      "csv_sha256": "5db1a0cc407550b69c007dd813da9d8de6609d1678d3fe2d0beb5171c6affc41",
+      "task_file": "data/tasks/opt/opt_t0002.json",
+      "gt_file": "data/gt/opt/opt_t0002.json"
+    },
+    {
+      "task_id": "opt_t0003",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0003.csv",
+      "csv_sha256": "5feda72975d83085ff23e7756712f6c30711f049356c0f2898c775d08f1020f5",
+      "task_file": "data/tasks/opt/opt_t0003.json",
+      "gt_file": "data/gt/opt/opt_t0003.json"
+    },
+    {
+      "task_id": "opt_t0004",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0004.csv",
+      "csv_sha256": "518d24cc53855e8881074337652b4fc47f8ef422cc892406cee15474872bade7",
+      "task_file": "data/tasks/opt/opt_t0004.json",
+      "gt_file": "data/gt/opt/opt_t0004.json"
+    },
+    {
+      "task_id": "opt_t0005",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0005.csv",
+      "csv_sha256": "f53c1872d9fc73076a19afdc80f8ca3701d6b85bf46e87a470609033d77ec227",
+      "task_file": "data/tasks/opt/opt_t0005.json",
+      "gt_file": "data/gt/opt/opt_t0005.json"
+    },
+    {
+      "task_id": "opt_t0006",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0006.csv",
+      "csv_sha256": "cd6bf203da2e98fa8fe60c4658cbea61d9cb3b3d0ec2db05846526a63f0b09b6",
+      "task_file": "data/tasks/opt/opt_t0006.json",
+      "gt_file": "data/gt/opt/opt_t0006.json"
+    },
+    {
+      "task_id": "opt_t0007",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0007.csv",
+      "csv_sha256": "398ca76b3cf3f47a91e77e40030ed2f45b7b98783b91f3bdb0da5f65463edf61",
+      "task_file": "data/tasks/opt/opt_t0007.json",
+      "gt_file": "data/gt/opt/opt_t0007.json"
+    },
+    {
+      "task_id": "opt_t0008",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0008.csv",
+      "csv_sha256": "e1a44e38bd04c64bf24a6bc3270f089c32af9f56f4bac04da394178b7e02e4ce",
+      "task_file": "data/tasks/opt/opt_t0008.json",
+      "gt_file": "data/gt/opt/opt_t0008.json"
+    },
+    {
+      "task_id": "opt_t0009",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0009.csv",
+      "csv_sha256": "fb75ff46dc344bcb8a69d3b916d7d1c0836ea94d17539fd80c2869343fb95d82",
+      "task_file": "data/tasks/opt/opt_t0009.json",
+      "gt_file": "data/gt/opt/opt_t0009.json"
+    },
+    {
+      "task_id": "opt_t0010",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0010.csv",
+      "csv_sha256": "21ebf2787e21f809740328864ac96aa66d3f123521f2733bf9b169019e9ba30e",
+      "task_file": "data/tasks/opt/opt_t0010.json",
+      "gt_file": "data/gt/opt/opt_t0010.json"
+    },
+    {
+      "task_id": "opt_t0011",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0011.csv",
+      "csv_sha256": "6ad8a3bfd55280779bc669033d354c5e37026f4b81890f90976a88b25dfb91b5",
+      "task_file": "data/tasks/opt/opt_t0011.json",
+      "gt_file": "data/gt/opt/opt_t0011.json"
+    },
+    {
+      "task_id": "opt_t0012",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0012.csv",
+      "csv_sha256": "06e00995737e09d816eafee2baaf5d6a55211abac27cfc7b844b745074a0d454",
+      "task_file": "data/tasks/opt/opt_t0012.json",
+      "gt_file": "data/gt/opt/opt_t0012.json"
+    },
+    {
+      "task_id": "opt_t0013",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0013.csv",
+      "csv_sha256": "fe8a72fefe12e9710c52083fc8a11d54111d1cbc33d8e616b534da2e115e828f",
+      "task_file": "data/tasks/opt/opt_t0013.json",
+      "gt_file": "data/gt/opt/opt_t0013.json"
+    },
+    {
+      "task_id": "opt_t0014",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0014.csv",
+      "csv_sha256": "f6e033bae5833e0a7e5d304e65c5dd4b590228ebb8a2eee319dfaf2a43afb479",
+      "task_file": "data/tasks/opt/opt_t0014.json",
+      "gt_file": "data/gt/opt/opt_t0014.json"
+    },
+    {
+      "task_id": "opt_t0015",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0015.csv",
+      "csv_sha256": "bc3fefe227741ecef580aa6e7ce50065d13f4e149209f6dc20c934f8f932d5a7",
+      "task_file": "data/tasks/opt/opt_t0015.json",
+      "gt_file": "data/gt/opt/opt_t0015.json"
+    },
+    {
+      "task_id": "opt_t0016",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0016.csv",
+      "csv_sha256": "0623fed23ae7222dd5ac93e1afdb32b0369d1e4d22fac0ef71d000ac15dc8de0",
+      "task_file": "data/tasks/opt/opt_t0016.json",
+      "gt_file": "data/gt/opt/opt_t0016.json"
+    },
+    {
+      "task_id": "opt_t0017",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0017.csv",
+      "csv_sha256": "cf18c8dca84964c8b7a3891056fd10b57c6fa8fc699125f4d58cf592916a5b47",
+      "task_file": "data/tasks/opt/opt_t0017.json",
+      "gt_file": "data/gt/opt/opt_t0017.json"
+    },
+    {
+      "task_id": "opt_t0018",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0018.csv",
+      "csv_sha256": "4e63c3576b9a3c0773ed9d43d3b69c294d92a8e9c2f1ca5e597d5233a575edbe",
+      "task_file": "data/tasks/opt/opt_t0018.json",
+      "gt_file": "data/gt/opt/opt_t0018.json"
+    },
+    {
+      "task_id": "opt_t0019",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0019.csv",
+      "csv_sha256": "500423c1c610a3baa8049b011fe7998b49242acb50017f89c6c4655002b533e1",
+      "task_file": "data/tasks/opt/opt_t0019.json",
+      "gt_file": "data/gt/opt/opt_t0019.json"
+    },
+    {
+      "task_id": "opt_t0020",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0020.csv",
+      "csv_sha256": "b5a9e893e949b436faf4b53f82601b4d9803f2acae1ac1a8a6905e70f6db00c3",
+      "task_file": "data/tasks/opt/opt_t0020.json",
+      "gt_file": "data/gt/opt/opt_t0020.json"
+    },
+    {
+      "task_id": "opt_t0021",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0021.csv",
+      "csv_sha256": "82daa07823dbadd9f492234e0835fac57cf6960c18638f5249005455ee0336bc",
+      "task_file": "data/tasks/opt/opt_t0021.json",
+      "gt_file": "data/gt/opt/opt_t0021.json"
+    },
+    {
+      "task_id": "opt_t0022",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0022.csv",
+      "csv_sha256": "2cfe11b18837a6d1a7a363252f9b44762cb70ca3be683205324d54c26de723f2",
+      "task_file": "data/tasks/opt/opt_t0022.json",
+      "gt_file": "data/gt/opt/opt_t0022.json"
+    },
+    {
+      "task_id": "opt_t0023",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0023.csv",
+      "csv_sha256": "920644345e3c788280be83114e5203313db24d2ac0270cbe14f6f055eeb543e1",
+      "task_file": "data/tasks/opt/opt_t0023.json",
+      "gt_file": "data/gt/opt/opt_t0023.json"
+    },
+    {
+      "task_id": "opt_t0024",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0024.csv",
+      "csv_sha256": "5cc4905dd138fdab4b5f6dd89af572af10163635c99c63e8cd79bc34dc8075d0",
+      "task_file": "data/tasks/opt/opt_t0024.json",
+      "gt_file": "data/gt/opt/opt_t0024.json"
+    },
+    {
+      "task_id": "opt_t0025",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0025.csv",
+      "csv_sha256": "dc384b51a4b9185550713457f6f55d003ea51825101faff2ad40ff883834f553",
+      "task_file": "data/tasks/opt/opt_t0025.json",
+      "gt_file": "data/gt/opt/opt_t0025.json"
+    },
+    {
+      "task_id": "opt_t0026",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0026.csv",
+      "csv_sha256": "10b706afa35d54295587b2de24a8021bdfa5dd2dd08f46bb816e4f106b483870",
+      "task_file": "data/tasks/opt/opt_t0026.json",
+      "gt_file": "data/gt/opt/opt_t0026.json"
+    },
+    {
+      "task_id": "opt_t0027",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0027.csv",
+      "csv_sha256": "3934f96fb59a9c1f7052a6fc16c02c90d9741d97b4d449c7a5917cd8f393c434",
+      "task_file": "data/tasks/opt/opt_t0027.json",
+      "gt_file": "data/gt/opt/opt_t0027.json"
+    },
+    {
+      "task_id": "opt_t0028",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0028.csv",
+      "csv_sha256": "67ede1ceabb0e737ec90eda8b8eac51b62c87be6715159164e81554241e7e2a7",
+      "task_file": "data/tasks/opt/opt_t0028.json",
+      "gt_file": "data/gt/opt/opt_t0028.json"
+    },
+    {
+      "task_id": "opt_t0029",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0029.csv",
+      "csv_sha256": "ed7966e0bb381c97b729534ee455f8c1ffb3936f29b70ee8c1821addcae60fec",
+      "task_file": "data/tasks/opt/opt_t0029.json",
+      "gt_file": "data/gt/opt/opt_t0029.json"
+    },
+    {
+      "task_id": "opt_t0030",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0030.csv",
+      "csv_sha256": "2385f0e1ba37f95819e1aec17c307f11835f20514c7e0d20f9dd94cf3ae433fe",
+      "task_file": "data/tasks/opt/opt_t0030.json",
+      "gt_file": "data/gt/opt/opt_t0030.json"
+    },
+    {
+      "task_id": "opt_t0031",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0031.csv",
+      "csv_sha256": "649ef80e9a3e751fbdc53c3c37045851d2afcdac2845eb49adf28def3c07ba79",
+      "task_file": "data/tasks/opt/opt_t0031.json",
+      "gt_file": "data/gt/opt/opt_t0031.json"
+    },
+    {
+      "task_id": "opt_t0032",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0032.csv",
+      "csv_sha256": "b6d5c3992d0fd39e70a60aa635b2b2495209b27a9038ae2da69c95773b08e1e7",
+      "task_file": "data/tasks/opt/opt_t0032.json",
+      "gt_file": "data/gt/opt/opt_t0032.json"
+    },
+    {
+      "task_id": "opt_t0033",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0033.csv",
+      "csv_sha256": "96a99c03db5efcacc54d1c92e03b738293b3d0c33fa14f5ca15c1ef428c13955",
+      "task_file": "data/tasks/opt/opt_t0033.json",
+      "gt_file": "data/gt/opt/opt_t0033.json"
+    },
+    {
+      "task_id": "opt_t0034",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0034.csv",
+      "csv_sha256": "1817145752a386563228540bc1656b4e229505f941035a3d8a601c716bb25c0a",
+      "task_file": "data/tasks/opt/opt_t0034.json",
+      "gt_file": "data/gt/opt/opt_t0034.json"
+    },
+    {
+      "task_id": "opt_t0035",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0035.csv",
+      "csv_sha256": "e6849122041ec4670d94c901eda244254f67307afb3afc05921cbfbb8cad01fa",
+      "task_file": "data/tasks/opt/opt_t0035.json",
+      "gt_file": "data/gt/opt/opt_t0035.json"
+    },
+    {
+      "task_id": "opt_t0036",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0036.csv",
+      "csv_sha256": "d53f152197894012476e460bd269c56c2a681070da3f0a0c5408d7f8a0e3bd97",
+      "task_file": "data/tasks/opt/opt_t0036.json",
+      "gt_file": "data/gt/opt/opt_t0036.json"
+    },
+    {
+      "task_id": "opt_t0037",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0037.csv",
+      "csv_sha256": "559139c63e4952356c032f647a8961d8d531e1ef5735fc373b731c27603252b0",
+      "task_file": "data/tasks/opt/opt_t0037.json",
+      "gt_file": "data/gt/opt/opt_t0037.json"
+    },
+    {
+      "task_id": "opt_t0038",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0038.csv",
+      "csv_sha256": "d335305ce122c7976f178cd5f08432a550310d5ca023ac2d230f61bf06435fe4",
+      "task_file": "data/tasks/opt/opt_t0038.json",
+      "gt_file": "data/gt/opt/opt_t0038.json"
+    },
+    {
+      "task_id": "opt_t0039",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "duplicates",
+      "csv": "data/csv/opt/opt_c0039.csv",
+      "csv_sha256": "dbe03d8a1beb9378d59cf3043830f18da099ac0e7bfe8db2f0c7b0ee73d9b2fa",
+      "task_file": "data/tasks/opt/opt_t0039.json",
+      "gt_file": "data/gt/opt/opt_t0039.json"
+    },
+    {
+      "task_id": "opt_t0040",
+      "split": "opt",
+      "task_type": "T4_best_method",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/opt/opt_c0040.csv",
+      "csv_sha256": "af18b51010bf55c83258a164a32d0a4f71831cb0dfb665e84dc706dfc481b508",
+      "task_file": "data/tasks/opt/opt_t0040.json",
+      "gt_file": "data/gt/opt/opt_t0040.json"
+    },
+    {
+      "task_id": "opt_t0041",
+      "split": "opt",
+      "task_type": "T5_seed_stability",
+      "scenario": "ties",
+      "csv": "data/csv/opt/opt_c0041.csv",
+      "csv_sha256": "fdf9e2d00848c2c366452a3cb025976f1c967c51359d5724c4a0348e14a7304e",
+      "task_file": "data/tasks/opt/opt_t0041.json",
+      "gt_file": "data/gt/opt/opt_t0041.json"
+    },
+    {
+      "task_id": "opt_t0042",
+      "split": "opt",
+      "task_type": "T6_conclusion",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/opt/opt_c0042.csv",
+      "csv_sha256": "d4a645d547aec879f31ab87d5e3c28210b3a3405fe1bc595a30eb1687215471e",
+      "task_file": "data/tasks/opt/opt_t0042.json",
+      "gt_file": "data/gt/opt/opt_t0042.json"
+    },
+    {
+      "task_id": "opt_t0043",
+      "split": "opt",
+      "task_type": "T1_mean_rank",
+      "scenario": "normal",
+      "csv": "data/csv/opt/opt_c0043.csv",
+      "csv_sha256": "a8c262afd9e4f67a66085b7809fcf43c10d7a48856b7de745461adc71b4a21a2",
+      "task_file": "data/tasks/opt/opt_t0043.json",
+      "gt_file": "data/gt/opt/opt_t0043.json"
+    },
+    {
+      "task_id": "opt_t0044",
+      "split": "opt",
+      "task_type": "T2_std_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/opt/opt_c0044.csv",
+      "csv_sha256": "1842e109aa484457796020d4d0dcff5179081d4111f0c3f905799397de6356de",
+      "task_file": "data/tasks/opt/opt_t0044.json",
+      "gt_file": "data/gt/opt/opt_t0044.json"
+    },
+    {
+      "task_id": "opt_t0045",
+      "split": "opt",
+      "task_type": "T3_diff_compare",
+      "scenario": "corrupted_csv",
+      "csv": "data/csv/opt/opt_c0045.csv",
+      "csv_sha256": "1ddb617adc3ce08c24dc286671701b68106f0d9af4ac4bf018c814a96226e36e",
+      "task_file": "data/tasks/opt/opt_t0045.json",
+      "gt_file": "data/gt/opt/opt_t0045.json"
+    },
+    {
+      "task_id": "val_t0001",
+      "split": "val",
+      "task_type": "T1_mean_rank",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/val/val_c0001.csv",
+      "csv_sha256": "1cc581fdcfe90607bb0243a8a4bcb1cfc02d57a5903f69df63f47714e14c92d1",
+      "task_file": "data/tasks/val/val_t0001.json",
+      "gt_file": "data/gt/val/val_t0001.json"
+    },
+    {
+      "task_id": "val_t0002",
+      "split": "val",
+      "task_type": "T2_std_stability",
+      "scenario": "ties",
+      "csv": "data/csv/val/val_c0002.csv",
+      "csv_sha256": "594dea00d7a0d007819d41a4957a652ce7d772f3272ef32751753b0a506a6ed5",
+      "task_file": "data/tasks/val/val_t0002.json",
+      "gt_file": "data/gt/val/val_t0002.json"
+    },
+    {
+      "task_id": "val_t0003",
+      "split": "val",
+      "task_type": "T3_diff_compare",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/val/val_c0003.csv",
+      "csv_sha256": "e2702a070eaa0e616da5441bff01db25d1790a997c2f51b13bbf819b9b9802c2",
+      "task_file": "data/tasks/val/val_t0003.json",
+      "gt_file": "data/gt/val/val_t0003.json"
+    },
+    {
+      "task_id": "val_t0004",
+      "split": "val",
+      "task_type": "T4_best_method",
+      "scenario": "normal",
+      "csv": "data/csv/val/val_c0004.csv",
+      "csv_sha256": "198e07d720fb2e64080d8e50c20e4d8a1104a14026c6ddde332c08c12cd7c37a",
+      "task_file": "data/tasks/val/val_t0004.json",
+      "gt_file": "data/gt/val/val_t0004.json"
+    },
+    {
+      "task_id": "val_t0005",
+      "split": "val",
+      "task_type": "T5_seed_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/val/val_c0005.csv",
+      "csv_sha256": "b830995f46b02710dc8120de58a18b5925df2d02da1ba4850641e7d4f4f0442d",
+      "task_file": "data/tasks/val/val_t0005.json",
+      "gt_file": "data/gt/val/val_t0005.json"
+    },
+    {
+      "task_id": "val_t0006",
+      "split": "val",
+      "task_type": "T6_conclusion",
+      "scenario": "duplicates",
+      "csv": "data/csv/val/val_c0006.csv",
+      "csv_sha256": "c993dbc4e52f4c4a52a9d2f793adb4b4865111d018fb4ec08d5939aad204407e",
+      "task_file": "data/tasks/val/val_t0006.json",
+      "gt_file": "data/gt/val/val_t0006.json"
+    },
+    {
+      "task_id": "val_t0007",
+      "split": "val",
+      "task_type": "T1_mean_rank",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/val/val_c0007.csv",
+      "csv_sha256": "e41eb4dcbb20789dcbd07dad835687c9dec00dc568cb445845c5c6c822d7c4a2",
+      "task_file": "data/tasks/val/val_t0007.json",
+      "gt_file": "data/gt/val/val_t0007.json"
+    },
+    {
+      "task_id": "val_t0008",
+      "split": "val",
+      "task_type": "T2_std_stability",
+      "scenario": "ties",
+      "csv": "data/csv/val/val_c0008.csv",
+      "csv_sha256": "aeef2d3a2a2fb04a4bff1ac31c5cb897a7c77ed015ef74061819e4b18208bdf2",
+      "task_file": "data/tasks/val/val_t0008.json",
+      "gt_file": "data/gt/val/val_t0008.json"
+    },
+    {
+      "task_id": "val_t0009",
+      "split": "val",
+      "task_type": "T3_diff_compare",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/val/val_c0009.csv",
+      "csv_sha256": "c0abf276a16c3b9af350919701bb260e7c90d7a04bdeba47b4aadef451e7eab5",
+      "task_file": "data/tasks/val/val_t0009.json",
+      "gt_file": "data/gt/val/val_t0009.json"
+    },
+    {
+      "task_id": "val_t0010",
+      "split": "val",
+      "task_type": "T4_best_method",
+      "scenario": "normal",
+      "csv": "data/csv/val/val_c0010.csv",
+      "csv_sha256": "42081836fe8afb2a610b69a8e5a82d30db7ee10431be5fe45787c18c8f02d558",
+      "task_file": "data/tasks/val/val_t0010.json",
+      "gt_file": "data/gt/val/val_t0010.json"
+    },
+    {
+      "task_id": "val_t0011",
+      "split": "val",
+      "task_type": "T5_seed_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/val/val_c0011.csv",
+      "csv_sha256": "82a0090b40850eda46a6f88098e22e8f1a255dd825f326b686967665cb51dd1b",
+      "task_file": "data/tasks/val/val_t0011.json",
+      "gt_file": "data/gt/val/val_t0011.json"
+    },
+    {
+      "task_id": "val_t0012",
+      "split": "val",
+      "task_type": "T6_conclusion",
+      "scenario": "duplicates",
+      "csv": "data/csv/val/val_c0012.csv",
+      "csv_sha256": "54ff1d4424a789142541c1a1c5db6c1f3bfe97fa1eb90f662fbf063d64a38303",
+      "task_file": "data/tasks/val/val_t0012.json",
+      "gt_file": "data/gt/val/val_t0012.json"
+    },
+    {
+      "task_id": "val_t0013",
+      "split": "val",
+      "task_type": "T1_mean_rank",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/val/val_c0013.csv",
+      "csv_sha256": "4cf66212c3ebfa339a0cfc5b4f4871fc74d0232e0fe216ac8f0b5ea19d341538",
+      "task_file": "data/tasks/val/val_t0013.json",
+      "gt_file": "data/gt/val/val_t0013.json"
+    },
+    {
+      "task_id": "val_t0014",
+      "split": "val",
+      "task_type": "T2_std_stability",
+      "scenario": "ties",
+      "csv": "data/csv/val/val_c0014.csv",
+      "csv_sha256": "3bc525e059466aa7ae7cf47ad7a72c07633d412e798d050468cba00336929db8",
+      "task_file": "data/tasks/val/val_t0014.json",
+      "gt_file": "data/gt/val/val_t0014.json"
+    },
+    {
+      "task_id": "val_t0015",
+      "split": "val",
+      "task_type": "T3_diff_compare",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/val/val_c0015.csv",
+      "csv_sha256": "d872fa46c74a6e338fbae11e298d4cc59bbf576ecffda53fe89b7343e79638c6",
+      "task_file": "data/tasks/val/val_t0015.json",
+      "gt_file": "data/gt/val/val_t0015.json"
+    },
+    {
+      "task_id": "val_t0016",
+      "split": "val",
+      "task_type": "T4_best_method",
+      "scenario": "normal",
+      "csv": "data/csv/val/val_c0016.csv",
+      "csv_sha256": "3c010d97d3c157fb25bde758cdba3dd4c0bef64e9a45cc83910adaeeec5ea178",
+      "task_file": "data/tasks/val/val_t0016.json",
+      "gt_file": "data/gt/val/val_t0016.json"
+    },
+    {
+      "task_id": "val_t0017",
+      "split": "val",
+      "task_type": "T5_seed_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/val/val_c0017.csv",
+      "csv_sha256": "04198b43d019076a1a6ae2f42a6caab9f174215d40813ad3ccb4ab50c5f9ecb2",
+      "task_file": "data/tasks/val/val_t0017.json",
+      "gt_file": "data/gt/val/val_t0017.json"
+    },
+    {
+      "task_id": "val_t0018",
+      "split": "val",
+      "task_type": "T6_conclusion",
+      "scenario": "duplicates",
+      "csv": "data/csv/val/val_c0018.csv",
+      "csv_sha256": "10537ae83fc3dace62f4f61a1a2e59073073ccaad6cc691bff72f51667871a9e",
+      "task_file": "data/tasks/val/val_t0018.json",
+      "gt_file": "data/gt/val/val_t0018.json"
+    },
+    {
+      "task_id": "val_t0019",
+      "split": "val",
+      "task_type": "T1_mean_rank",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/val/val_c0019.csv",
+      "csv_sha256": "572a4dbc64ad4304c62b4b2e5691507cf29b860add55c527523fffcc03679381",
+      "task_file": "data/tasks/val/val_t0019.json",
+      "gt_file": "data/gt/val/val_t0019.json"
+    },
+    {
+      "task_id": "val_t0020",
+      "split": "val",
+      "task_type": "T2_std_stability",
+      "scenario": "ties",
+      "csv": "data/csv/val/val_c0020.csv",
+      "csv_sha256": "8b5ff8a9ae31ad8911de198a893d09c88b55bc221306d720b118901ec5e95f64",
+      "task_file": "data/tasks/val/val_t0020.json",
+      "gt_file": "data/gt/val/val_t0020.json"
+    },
+    {
+      "task_id": "val_t0021",
+      "split": "val",
+      "task_type": "T3_diff_compare",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/val/val_c0021.csv",
+      "csv_sha256": "2df14c1b23e589beedc7b18bd05ac66114d1af6473868d5700a205fa092fdcbd",
+      "task_file": "data/tasks/val/val_t0021.json",
+      "gt_file": "data/gt/val/val_t0021.json"
+    },
+    {
+      "task_id": "val_t0022",
+      "split": "val",
+      "task_type": "T4_best_method",
+      "scenario": "normal",
+      "csv": "data/csv/val/val_c0022.csv",
+      "csv_sha256": "bcff9bc977b9a8e02c997ceb860058bc76420109e8e4f0ed918acd081a71092b",
+      "task_file": "data/tasks/val/val_t0022.json",
+      "gt_file": "data/gt/val/val_t0022.json"
+    },
+    {
+      "task_id": "val_t0023",
+      "split": "val",
+      "task_type": "T5_seed_stability",
+      "scenario": "missing_values",
+      "csv": "data/csv/val/val_c0023.csv",
+      "csv_sha256": "f817b940292b9ee05ce5c9162c9a57a16b5756b16aa66c75357c89f1140d2d51",
+      "task_file": "data/tasks/val/val_t0023.json",
+      "gt_file": "data/gt/val/val_t0023.json"
+    },
+    {
+      "task_id": "val_t0024",
+      "split": "val",
+      "task_type": "T6_conclusion",
+      "scenario": "duplicates",
+      "csv": "data/csv/val/val_c0024.csv",
+      "csv_sha256": "0fe53720a169be6095df320f29de7ada8914ca6e30b251228e671237f187cb13",
+      "task_file": "data/tasks/val/val_t0024.json",
+      "gt_file": "data/gt/val/val_t0024.json"
+    },
+    {
+      "task_id": "val_t0025",
+      "split": "val",
+      "task_type": "T1_mean_rank",
+      "scenario": "corrupted_csv",
+      "csv": "data/csv/val/val_c0025.csv",
+      "csv_sha256": "5dde32d9d144f76b8f436275727c75a13a582b505c4c8440639470562644a611",
+      "task_file": "data/tasks/val/val_t0025.json",
+      "gt_file": "data/gt/val/val_t0025.json"
+    },
+    {
+      "task_id": "test_t0001",
+      "split": "test",
+      "task_type": "T1_mean_rank",
+      "scenario": "ties",
+      "csv": "data/csv/test/test_c0001.csv",
+      "csv_sha256": "fe0b083fde81a2f28403578bd1fa945f2c7e4515fe36df4ee1b582091abed9ce",
+      "task_file": "data/tasks/test/test_t0001.json",
+      "gt_file": "data/gt/test/test_t0001.json"
+    },
+    {
+      "task_id": "test_t0002",
+      "split": "test",
+      "task_type": "T2_std_stability",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/test/test_c0002.csv",
+      "csv_sha256": "4e6b432edc7d3ec09e18b4cab114ef77f27329231e54002a9c5fe84082a967d0",
+      "task_file": "data/tasks/test/test_t0002.json",
+      "gt_file": "data/gt/test/test_t0002.json"
+    },
+    {
+      "task_id": "test_t0003",
+      "split": "test",
+      "task_type": "T3_diff_compare",
+      "scenario": "normal",
+      "csv": "data/csv/test/test_c0003.csv",
+      "csv_sha256": "42206ce45bbc79490f2940f0106b9d3c9e4039bc635b640e39f1398624f0d1fd",
+      "task_file": "data/tasks/test/test_t0003.json",
+      "gt_file": "data/gt/test/test_t0003.json"
+    },
+    {
+      "task_id": "test_t0004",
+      "split": "test",
+      "task_type": "T4_best_method",
+      "scenario": "missing_values",
+      "csv": "data/csv/test/test_c0004.csv",
+      "csv_sha256": "113f758b68c7af4ec690dadb1e0000182972d34815c7c26d02dfa15580dde7b8",
+      "task_file": "data/tasks/test/test_t0004.json",
+      "gt_file": "data/gt/test/test_t0004.json"
+    },
+    {
+      "task_id": "test_t0005",
+      "split": "test",
+      "task_type": "T5_seed_stability",
+      "scenario": "duplicates",
+      "csv": "data/csv/test/test_c0005.csv",
+      "csv_sha256": "eefd6014fca715e96592161556e6ad87a9a999755649d9475250e40c27b4788e",
+      "task_file": "data/tasks/test/test_t0005.json",
+      "gt_file": "data/gt/test/test_t0005.json"
+    },
+    {
+      "task_id": "test_t0006",
+      "split": "test",
+      "task_type": "T6_conclusion",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/test/test_c0006.csv",
+      "csv_sha256": "3e7e7b7c49ec24850d3fc97161199aaa597e1915af4cab06c5e44ee1b338a5ee",
+      "task_file": "data/tasks/test/test_t0006.json",
+      "gt_file": "data/gt/test/test_t0006.json"
+    },
+    {
+      "task_id": "test_t0007",
+      "split": "test",
+      "task_type": "T1_mean_rank",
+      "scenario": "ties",
+      "csv": "data/csv/test/test_c0007.csv",
+      "csv_sha256": "bfc1fde21764316aefb31be28055e291fcc61d8b8a5e56aa143b2428442291b4",
+      "task_file": "data/tasks/test/test_t0007.json",
+      "gt_file": "data/gt/test/test_t0007.json"
+    },
+    {
+      "task_id": "test_t0008",
+      "split": "test",
+      "task_type": "T2_std_stability",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/test/test_c0008.csv",
+      "csv_sha256": "b4472ef17e9827bd267e2dfe773582839efa371f45d50051681465e5299ebd66",
+      "task_file": "data/tasks/test/test_t0008.json",
+      "gt_file": "data/gt/test/test_t0008.json"
+    },
+    {
+      "task_id": "test_t0009",
+      "split": "test",
+      "task_type": "T3_diff_compare",
+      "scenario": "normal",
+      "csv": "data/csv/test/test_c0009.csv",
+      "csv_sha256": "56332f4a8d07b8decf5af5f3770975f0001b60753841e6c9b6b6398d24a65461",
+      "task_file": "data/tasks/test/test_t0009.json",
+      "gt_file": "data/gt/test/test_t0009.json"
+    },
+    {
+      "task_id": "test_t0010",
+      "split": "test",
+      "task_type": "T4_best_method",
+      "scenario": "missing_values",
+      "csv": "data/csv/test/test_c0010.csv",
+      "csv_sha256": "75b2f11d591d0f76f15fa1d3188fba884c4f6790b64a6522c36e6814ec65ebfa",
+      "task_file": "data/tasks/test/test_t0010.json",
+      "gt_file": "data/gt/test/test_t0010.json"
+    },
+    {
+      "task_id": "test_t0011",
+      "split": "test",
+      "task_type": "T5_seed_stability",
+      "scenario": "duplicates",
+      "csv": "data/csv/test/test_c0011.csv",
+      "csv_sha256": "d85034b69fd4033d9d2fbf6bc594729e375ae5b49322bbd07290c65cd99604f2",
+      "task_file": "data/tasks/test/test_t0011.json",
+      "gt_file": "data/gt/test/test_t0011.json"
+    },
+    {
+      "task_id": "test_t0012",
+      "split": "test",
+      "task_type": "T6_conclusion",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/test/test_c0012.csv",
+      "csv_sha256": "5cf7e8df0fe7089ae3d834713fc521498641ad09ec9894d9af1d8aa98385364a",
+      "task_file": "data/tasks/test/test_t0012.json",
+      "gt_file": "data/gt/test/test_t0012.json"
+    },
+    {
+      "task_id": "test_t0013",
+      "split": "test",
+      "task_type": "T1_mean_rank",
+      "scenario": "ties",
+      "csv": "data/csv/test/test_c0013.csv",
+      "csv_sha256": "df907603a15ec4b67cc013a49ee1daefe6ce73de9b727c093c7116487011f1fa",
+      "task_file": "data/tasks/test/test_t0013.json",
+      "gt_file": "data/gt/test/test_t0013.json"
+    },
+    {
+      "task_id": "test_t0014",
+      "split": "test",
+      "task_type": "T2_std_stability",
+      "scenario": "single_valid_sample",
+      "csv": "data/csv/test/test_c0014.csv",
+      "csv_sha256": "a3f4e35cc57a3485afa9b9c50c314ef4b76ab2a12751a8c4c10f95a28c013d89",
+      "task_file": "data/tasks/test/test_t0014.json",
+      "gt_file": "data/gt/test/test_t0014.json"
+    },
+    {
+      "task_id": "test_t0015",
+      "split": "test",
+      "task_type": "T3_diff_compare",
+      "scenario": "normal",
+      "csv": "data/csv/test/test_c0015.csv",
+      "csv_sha256": "b52022265ca8f9b34a9f9356b26c18562d6edaecc1e8ee3ec0810032e5e64492",
+      "task_file": "data/tasks/test/test_t0015.json",
+      "gt_file": "data/gt/test/test_t0015.json"
+    },
+    {
+      "task_id": "test_t0016",
+      "split": "test",
+      "task_type": "T4_best_method",
+      "scenario": "missing_values",
+      "csv": "data/csv/test/test_c0016.csv",
+      "csv_sha256": "e5fb1cd48a2712343d354345f4ad7b25faade79ed33f3a703cf4715432ac6220",
+      "task_file": "data/tasks/test/test_t0016.json",
+      "gt_file": "data/gt/test/test_t0016.json"
+    },
+    {
+      "task_id": "test_t0017",
+      "split": "test",
+      "task_type": "T5_seed_stability",
+      "scenario": "duplicates",
+      "csv": "data/csv/test/test_c0017.csv",
+      "csv_sha256": "3f278656d4f46aab3552a627e53a885344f07f2232f247753da00ab9cee22267",
+      "task_file": "data/tasks/test/test_t0017.json",
+      "gt_file": "data/gt/test/test_t0017.json"
+    },
+    {
+      "task_id": "test_t0018",
+      "split": "test",
+      "task_type": "T6_conclusion",
+      "scenario": "unbalanced_seeds",
+      "csv": "data/csv/test/test_c0018.csv",
+      "csv_sha256": "80d2b330ed83093b3b5d3acfd989fa0c0afd21e4e513871173efe9c4e6299470",
+      "task_file": "data/tasks/test/test_t0018.json",
+      "gt_file": "data/gt/test/test_t0018.json"
+    },
+    {
+      "task_id": "test_t0019",
+      "split": "test",
+      "task_type": "T1_mean_rank",
+      "scenario": "ties",
+      "csv": "data/csv/test/test_c0019.csv",
+      "csv_sha256": "0617c7cefc04692d8a1fbffc43cbf82292d69298065d928a1ab9245dc12874d6",
+      "task_file": "data/tasks/test/test_t0019.json",
+      "gt_file": "data/gt/test/test_t0019.json"
+    },
+    {
+      "task_id": "test_t0020",
+      "split": "test",
+      "task_type": "T2_std_stability",
+      "scenario": "corrupted_csv",
+      "csv": "data/csv/test/test_c0020.csv",
+      "csv_sha256": "38bdeba2815d3e253a02f9c8e42c8ae96f9f8fcf7025246b4797a0f8f512947b",
+      "task_file": "data/tasks/test/test_t0020.json",
+      "gt_file": "data/gt/test/test_t0020.json"
+    }
+  ]
+}
