@@ -180,11 +180,62 @@ def add_code(doc: Document, lines: list[str]) -> None:
         _set_font(p.add_run(line if line else " "), size=9, mono=True)
 
 
-def add_table(doc: Document, rows: list[list[str]]) -> None:
+def add_caption(doc: Document, text: str, keep_next: bool = False) -> None:
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(6)
+    p.paragraph_format.space_after = Pt(3)
+    p.paragraph_format.first_line_indent = Pt(0)
+    p.paragraph_format.keep_with_next = keep_next
+    _set_font(p.add_run(text), cn=HEAD_FONT_CN, size=10.5, bold=True)
+
+
+def set_three_line(table) -> None:
+    """三线表：仅保留表顶线、表头下线与表底线，无竖线。"""
+    tbl_pr = table._tbl.tblPr
+    for old in tbl_pr.findall(qn("w:tblBorders")):
+        tbl_pr.remove(old)
+    borders = OxmlElement("w:tblBorders")
+    for edge, sz in (("top", 12), ("bottom", 12), ("left", 0), ("right", 0),
+                     ("insideH", 0), ("insideV", 0)):
+        el = OxmlElement("w:%s" % edge)
+        el.set(qn("w:val"), "single" if sz else "none")
+        el.set(qn("w:sz"), str(sz))
+        el.set(qn("w:space"), "0")
+        el.set(qn("w:color"), "000000")
+        borders.append(el)
+    tbl_pr.append(borders)
+    for cell in table.rows[0].cells:
+        tc_pr = cell._tc.get_or_add_tcPr()
+        tcb = OxmlElement("w:tcBorders")
+        bottom = OxmlElement("w:bottom")
+        bottom.set(qn("w:val"), "single")
+        bottom.set(qn("w:sz"), "6")
+        bottom.set(qn("w:space"), "0")
+        bottom.set(qn("w:color"), "000000")
+        tcb.append(bottom)
+        tc_pr.append(tcb)
+
+
+def add_table(doc: Document, rows: list[list[str]], three_line: bool = False) -> None:
     cols = max(len(r) for r in rows)
     table = doc.add_table(rows=len(rows), cols=cols)
     table.style = "Table Grid"
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
+    if three_line:
+        set_three_line(table)
+
+    # 按内容长度分配列宽（总宽 15.4 cm），避免表头被挤成两行
+    weights = []
+    for j in range(cols):
+        longest = max(len(re.sub(r"[`*]", "", r[j])) if j < len(r) else 0 for r in rows)
+        weights.append(max(4, min(24, longest)))
+    total = sum(weights)
+    widths = [Cm(15.4 * w / total) for w in weights]
+    for j, w in enumerate(widths):
+        for row in table.rows:
+            row.cells[j].width = w
     for i, row in enumerate(rows):
         for j in range(cols):
             cell = table.rows[i].cells[j]
@@ -199,6 +250,11 @@ def add_table(doc: Document, rows: list[list[str]]) -> None:
     for row in table.rows:
         trpr = row._tr.get_or_add_trPr()
         trpr.append(OxmlElement("w:cantSplit"))
+    # 整表尽量不跨页：除最后一行外，其余行与下一行保持同页
+    for row in table.rows[:-1]:
+        for cell in row.cells:
+            for par in cell.paragraphs:
+                par.paragraph_format.keep_with_next = True
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
 
 
@@ -206,16 +262,31 @@ def add_image(doc: Document, path: Path, alt: str) -> None:
     if not path.exists():
         print("[警告] 缺图：", path)
         return
+    width = Cm(15.0)
+    try:                                     # 竖长图缩窄，避免整页只放得下一张图
+        raw = path.read_bytes()[:24]
+        if raw[:8] == b"\x89PNG\r\n\x1a\n":
+            w = int.from_bytes(raw[16:20], "big")
+            h = int.from_bytes(raw[20:24], "big")
+            if w and h / w > 0.95:
+                width = Cm(12.2)
+    except OSError:
+        pass
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.add_run().add_picture(str(path), width=Cm(15.2))
-    cap = doc.add_paragraph()
-    cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    _set_font(cap.add_run(alt), size=9, bold=False)
+    p.paragraph_format.keep_with_next = True
+    p.paragraph_format.space_before = Pt(6)
+    p.add_run().add_picture(str(path), width=width)
+    add_caption(doc, alt)
 
 
-def render_md(doc: Document, md_path: Path, part: str) -> None:
-    lines = md_path.read_text(encoding="utf-8").split("\n")
+CAPTION = re.compile(r"^(表|图)\s*(\d+)\s+\S")
+
+
+def render_md(doc: Document, md_path: Path, part: str, level_shift: int = 0,
+              three_line: bool = False, text: str | None = None) -> None:
+    raw = text if text is not None else md_path.read_text(encoding="utf-8")
+    lines = raw.split("\n")
     i = 0
     buf: list[str] = []
 
@@ -257,7 +328,13 @@ def render_md(doc: Document, md_path: Path, part: str) -> None:
             while i < len(lines) and lines[i].strip().startswith("|"):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
                 i += 1
-            add_table(doc, rows)
+            add_table(doc, rows, three_line=three_line)
+            continue
+
+        if CAPTION.match(stripped) and stripped.startswith("表"):
+            flush()
+            add_caption(doc, stripped, keep_next=True)
+            i += 1
             continue
 
         m = re.match(r"^(#{1,4})\s+(.*)$", stripped)
@@ -269,7 +346,7 @@ def render_md(doc: Document, md_path: Path, part: str) -> None:
                 continue                     # 文档大标题由封面承担
             if text == "摘要":
                 text = "摘要（%s）" % part
-            doc.add_heading(text, level=level)
+            doc.add_heading(text, level=max(1, min(level + level_shift, 4)))
             i += 1
             continue
 
@@ -320,31 +397,56 @@ def part_title(doc: Document, text: str) -> None:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="合并 REVIEW.md + REPORT.md 为 Word 报告")
+    ap = argparse.ArgumentParser(description="生成 Word 报告（合并版 / 课程论文正式稿）")
+    ap.add_argument("--mode", choices=["merged", "paper"], default="merged")
     ap.add_argument("--review", default=str(ROOT / "REVIEW.md"))
     ap.add_argument("--report", default=str(ROOT / "REPORT.md"))
+    ap.add_argument("--paper", default=str(ROOT / "PAPER.md"))
     ap.add_argument("--out", default=str(ROOT / "docs" / "报告_合并.docx"))
     ap.add_argument("--title", default="基于执行反馈的科研数据分析 Agent Harness 递归自我改进")
     ap.add_argument("--subtitle", default="《深度学习》期末大作业 · 文献综述与实验报告")
+    ap.add_argument("--meta", default="")
     args = ap.parse_args(argv)
 
     doc = Document()
     setup(doc)
     add_page_number_footer(doc)
-    add_cover(doc, args.title, args.subtitle, [
-        ("课程名称", "深度学习"),
-        ("学生姓名", "（请填写）"),
-        ("学　　号", "（请填写）"),
-        ("专　　业", "（请填写）"),
-        ("完成日期", "2026 年 12 月 27 日"),
-    ])
-    add_toc(doc)
 
-    part_title(doc, "第一部分　文献综述：大模型的递归自我改进（RSI）")
-    render_md(doc, Path(args.review), "文献综述")
+    if args.mode == "paper":
+        raw = Path(args.paper).read_text(encoding="utf-8")
+        marker = "<!-- ABSTRACT_END -->"
+        head, body = (raw.split(marker, 1) + [""])[:2] if marker in raw else ("", raw)
+        add_cover(doc, args.title, args.subtitle, [
+            ("课程名称", "深度学习"),
+            ("学生姓名", "（请填写）"),
+            ("学　　号", "（请填写）"),
+            ("专　　业", "（请填写）"),
+            ("指导教师", "（请填写）"),
+            ("完成日期", "2026 年 12 月 27 日"),
+        ])
+        if head.strip():
+            render_md(doc, Path(args.paper), "论文", level_shift=-1,
+                      three_line=True, text=head)
+            doc.add_page_break()
+        add_toc(doc)
+        doc.add_page_break()
+        render_md(doc, Path(args.paper), "论文", level_shift=-1,
+                  three_line=True, text=body)
+    else:
+        add_cover(doc, args.title, args.subtitle, [
+            ("课程名称", "深度学习"),
+            ("学生姓名", "（请填写）"),
+            ("学　　号", "（请填写）"),
+            ("专　　业", "（请填写）"),
+            ("完成日期", "2026 年 12 月 27 日"),
+        ])
+        add_toc(doc)
 
-    part_title(doc, "第二部分　实验报告：三组正式对照（full 90 题）")
-    render_md(doc, Path(args.report), "实验报告")
+        part_title(doc, "第一部分　文献综述：大模型的递归自我改进（RSI）")
+        render_md(doc, Path(args.review), "文献综述")
+
+        part_title(doc, "第二部分　实验报告：三组正式对照（full 90 题）")
+        render_md(doc, Path(args.report), "实验报告")
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
